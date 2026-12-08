@@ -239,12 +239,17 @@ function eventCard(e){
   const dl=new Date(e.deadline).getTime();
   const diff=dl-now;
   let badge='', remain='';
-  if(diff<0){ badge=' <span class="badge badge-ended">受付終了</span>'; }
+  const startMs = e.apply_start ? new Date(e.apply_start).getTime() : null;
+  if(startMs && startMs>now){ badge=' <span class="badge badge-soon">受付前</span>'; }
+  else if(diff<0){ badge=' <span class="badge badge-ended">受付終了</span>'; }
   else{
     const hours=Math.floor(diff/3600000), days=Math.floor(hours/24);
     remain = days>=1 ? 'あと約'+days+'日' : 'あと約'+hours+'時間';
     if(diff<=24*3600*1000) badge=' <span class="badge badge-soon">締切間近</span>';
     else badge=' <span class="badge badge-open">受付中</span>';
+  }
+  if(e.found_at && (now - new Date(e.found_at).getTime()) < 72*3600*1000 && (now - new Date(e.found_at).getTime()) >= 0){
+    badge += ' <span class="badge badge-new">NEW 新規</span>';
   }
   const hotCls = (diff>=0 && diff<=24*3600*1000) ? ' card-hot card-deadline' : '';
   return '<div class="card'+hotCls+'"><strong class="card-name">'+esc(e.store)+'：'+esc(e.product)+'</strong>'+badge
