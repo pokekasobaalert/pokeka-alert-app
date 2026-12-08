@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html" aria-current="page">限定セット</a><a href="./checker.html">買取チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a></div></nav>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html" aria-current="page">限定セット</a><a href="./checker.html">売り時チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a></div></nav>
 <main><div class="wrap">
 <section class="tab"><h2>限定セット（限定セットだけ・発売日順）</h2><p class="small">限定セットを発売日順（古い順）に並べています。商品はプルダウンから選んで絞り込めます。発売日が確認できなかった商品（コンゴウ団 スペシャルセット）は「発売日未確認」として最後に表示しています。各商品には買取価格（最高買取・出典と確認時点付き、または未確認）を必ず表示しています。</p><div class="controls">
 <select id="q" aria-label="商品を選ぶ"><option value="">すべての商品</option></select>
@@ -16,6 +16,7 @@
 <option value="release-asc" selected>発売順（古い順）</option>
 <option value="release-desc">発売順（新しい順）</option>
 <option value="price-desc">相場が高い順</option>
+<option value="buyback-desc">買取が高い順</option>
 <option value="price-asc">相場が安い順</option>
 <option value="ratio-desc">定価比が高い順</option>
 <option value="diff-desc">前回比（上昇順）</option>
@@ -31,7 +32,8 @@
 <a href="./about.html">運営者情報</a>
 <a href="./contact.html">お問い合わせ</a>
 </nav>
-<p class="small">ポケカBOX相場アラート（X・Instagram・Threads：@pokeka_alert）</p>
+<section class="footer-sns"><h2>更新通知はSNSで</h2><p class="small">相場の変動・値上がり速報・抽選の締切リマインドは、SNSでお知らせしています。フォローして最新情報を受け取ってください。</p><div class="sns-links"><a href="https://x.com/pokeka_alert" target="_blank" rel="noopener">X @pokeka_alert</a><a href="https://www.instagram.com/pokeka_alert/" target="_blank" rel="noopener">Instagram @pokeka_alert</a><a href="https://www.threads.net/@pokeka_alert" target="_blank" rel="noopener">Threads @pokeka_alert</a></div></section>
+<p class="small">ポケカBOX相場アラート</p>
 <p class="small">© 2026 ポケカBOX相場アラート</p>
 <p class="small">「ポケモン」「ポケットモンスター」は任天堂・クリーチャーズ・ゲームフリークの登録商標です。当サイトは公式サイトではありません。</p>
 </div></footer>

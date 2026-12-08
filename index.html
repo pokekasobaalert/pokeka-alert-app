@@ -8,28 +8,31 @@
 <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html" aria-current="page">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">買取チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a></div></nav>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html" aria-current="page">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">売り時チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a></div></nav>
 <header class="site-head"><div class="wrap">
 <h1>ポケカBOX相場・予約アラート</h1>
 <p>定価と相場、買取比較、抽選・再販の締切を、3秒で今日やることが分かる画面に。</p>
-<p class="small" id="asof">最終更新：読み込み中…</p>
+<div class="hero"><img class="hero-img" src="./assets/hakomaru.webp" alt="ポケカBOX相場アラートのマスコット「はこまる」と金色のBOX" onerror="this.remove()"><div class="hero-text"><p class="trust-line">毎日更新中 ― すべての価格に、出典と確認時点がついています</p><p class="small" id="asof">最終更新：読み込み中…</p></div></div>
 <div class="stats" id="stats"></div>
 <p class="small">掲載している価格は参考値です。購入や売却の判断は、必ず各販売店・買取店の公式ページで最新の価格と条件をご確認ください。</p>
 </div></header>
 <main><div class="wrap">
 <div class="ad-slot" aria-label="広告枠">広告（準備中）</div>
-<section class="tab"><h2>今日やること</h2>
-<p class="small">抽選は締切が近い順に並んでいます。詳しくは<a href="./events.html">抽選・新弾ページ</a>へ。</p>
+<section class="tab"><h2>今日締切の抽選</h2>
+<p class="small">今日が締切の抽選を大きく表示しています。応募条件は各カードと<a href="./events.html">抽選・新弾ページ</a>でご確認ください。</p>
 <div id="today-events"></div>
 </section>
 <section class="tab"><h2>注目のBOX相場（上位3件）</h2><div id="top-boxes"></div>
+<p><a href="./box.html">BOX相場をすべて見る →</a></p>
+</section>
+<section class="tab"><h2>値上がりしているBOX（前回比プラス上位）</h2><div id="top-risers"></div>
 <p><a href="./box.html">BOX相場をすべて見る →</a></p>
 </section>
 <section class="tab"><h2>各ページのご案内</h2>
 <div class="page-cards">
 <a class="page-card" href="./box.html"><strong>BOX相場（発売順）</strong><span>歴代BOXを発売順に表示。相場・定価比・前回比と店舗別価格</span></a>
 <a class="page-card" href="./limited.html"><strong>限定セット（発売日順）</strong><span>限定セットだけを発売日順に表示。相場・定価比・前回比</span></a>
-<a class="page-card" href="./checker.html"><strong>買取チェッカー</strong><span>高額限定セットの店舗別買取比較・最高買取</span></a>
+<a class="page-card" href="./checker.html"><strong>売り時チェッカー</strong><span>定価・相場・最高買取を並べて「今売るといくらか」が分かる</span></a>
 <a class="page-card" href="./events.html"><strong>抽選・新弾予定</strong><span>抽選・再販は締切が近い順に表示。新弾発売予定表つき</span></a>
 <a class="page-card" href="./mypage.html"><strong>マイページ（アラート一覧）</strong><span>自分が登録したアラート商品だけの相場が並ぶページ。登録もここから</span></a>
 <a class="page-card" href="./links.html"><strong>おすすめリンク</strong><span>サプライのおすすめ（※PRを含みます）と出典一覧</span></a>
@@ -44,7 +47,8 @@
 <a href="./about.html">運営者情報</a>
 <a href="./contact.html">お問い合わせ</a>
 </nav>
-<p class="small">ポケカBOX相場アラート（X・Instagram・Threads：@pokeka_alert）</p>
+<section class="footer-sns"><h2>更新通知はSNSで</h2><p class="small">相場の変動・値上がり速報・抽選の締切リマインドは、SNSでお知らせしています。フォローして最新情報を受け取ってください。</p><div class="sns-links"><a href="https://x.com/pokeka_alert" target="_blank" rel="noopener">X @pokeka_alert</a><a href="https://www.instagram.com/pokeka_alert/" target="_blank" rel="noopener">Instagram @pokeka_alert</a><a href="https://www.threads.net/@pokeka_alert" target="_blank" rel="noopener">Threads @pokeka_alert</a></div></section>
+<p class="small">ポケカBOX相場アラート</p>
 <p class="small">© 2026 ポケカBOX相場アラート</p>
 <p class="small">「ポケモン」「ポケットモンスター」は任天堂・クリーチャーズ・ゲームフリークの登録商標です。当サイトは公式サイトではありません。</p>
 </div></footer>

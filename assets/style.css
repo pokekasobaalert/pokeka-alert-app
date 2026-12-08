@@ -55,3 +55,54 @@ details{margin-top:8px} summary{cursor:pointer;color:#8ecbff}
 .page-card{display:block;background:#161d27;border:1px solid #2a3442;border-radius:12px;padding:16px;color:#f2f2f2;text-decoration:none}
 .page-card strong{display:block;font-size:1.1rem;color:#ffd75e;margin-bottom:4px}
 .page-card span{font-size:.9rem;color:#b8c0cc}
+
+/* ===== デザイナー改善（2026-12-08）: 数字を主役に、細部は小さく薄く ===== */
+.small{color:#98a2b3}
+.fine{font-size:.75rem;color:#7d8698;overflow-wrap:anywhere;line-height:1.5}
+.kv{font-size:1rem;margin:2px 0}
+.kv .unknown{color:#98a2b3}
+.dim{color:#98a2b3}
+.card-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.card-name{font-size:1.12rem}
+.price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin:6px 0 2px}
+.price-label{font-size:.85rem;font-weight:700;color:#98a2b3;letter-spacing:.08em}
+.price{font-size:2rem;line-height:1.15}
+.ratio-badge{display:inline-block;background:#d4af37;color:#111;font-weight:800;font-size:.85rem;padding:2px 10px;border-radius:999px}
+.diff-big{display:inline-block;font-size:1.05rem;font-weight:800;padding:2px 10px;border-radius:8px}
+.diff-up{background:#571622;color:#ff9db0}
+.diff-down{background:#12283f;color:#8ecbff}
+.diff-flat{background:#232f3f;color:#98a2b3}
+.buyback-box{background:#101825;border:1px solid #2a3442;border-radius:10px;padding:8px 12px;margin:8px 0}
+.buyback-box .k{font-size:.85rem;font-weight:700;color:#98a2b3;letter-spacing:.08em}
+.buyback-price{font-size:1.5rem;font-weight:800;color:#7fe0b0}
+.gap{display:inline-block;font-size:.9rem;font-weight:700;color:#c8d2e0;margin-left:6px}
+.gap-plus{color:#7fe0b0}
+/* ヒーロー／信頼バナー */
+.hero{display:flex;gap:16px;align-items:center;background:#161d27;border:1px solid #2a3442;border-radius:14px;padding:16px;margin:14px 0}
+.hero-img{width:96px;height:96px;object-fit:cover;border-radius:50%;flex-shrink:0;border:2px solid #d4af37}
+.trust-line{font-size:1.25rem;font-weight:800;color:#ffd75e;margin:0 0 4px}
+@media (max-width:480px){.hero{flex-direction:column;text-align:center}.trust-line{font-size:1.1rem}}
+/* 今日締切の抽選 */
+.deadline-line{font-size:1.05rem;margin:4px 0}
+.remain-big{font-size:1.3rem;font-weight:800;color:#ff8a8a}
+/* 値上がりBOX */
+.riser-row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.riser-main{min-width:0}
+/* 売り時チェッカー */
+.sell-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}
+.sell-cell{background:#101825;border:1px solid #2a3442;border-radius:10px;padding:10px;text-align:center}
+.sell-cell .k{display:block;font-size:.8rem;font-weight:700;color:#98a2b3;letter-spacing:.08em}
+.sell-cell .v{display:block;font-size:1.35rem;font-weight:800;margin-top:2px}
+.sell-cell .v-gold{color:#ffd75e;font-size:1.6rem}
+@media (max-width:480px){.sell-cell .v{font-size:1.1rem}.sell-cell .v-gold{font-size:1.3rem}}
+.sell-points{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.sell-badge{display:inline-block;background:#d4af37;color:#111;font-weight:800;font-size:1rem;padding:4px 12px;border-radius:999px}
+/* 文脈アフィリエイト */
+.context-aff .link-card{margin:8px 0}
+/* SNS導線 */
+.footer-sns{border-top:1px solid #2a3442;margin-top:24px;padding-top:8px}
+.footer-sns h2{font-size:1.15rem}
+.sns-links{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.sns-links a{display:inline-block;padding:9px 16px;border-radius:999px;background:#161d27;border:1px solid #d4af37;color:#ffd75e;font-weight:700;text-decoration:none}
+.recent-toggle{display:flex;align-items:center;gap:8px;background:#10161e;border:1px solid #3a4656;border-radius:8px;padding:8px 12px;font-size:.95rem;flex:1 1 220px;cursor:pointer}
+.recent-toggle input{width:20px;height:20px;accent-color:#d4af37}
