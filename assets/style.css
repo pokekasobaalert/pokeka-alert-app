@@ -1,0 +1,54 @@
+/* 共通スタイル（全ページ共通） */
+/* スマホで左に寄って右が空白になる問題への対策:
+   - 全要素 box-sizing:border-box
+   - html/body の幅を 100% に固定し、横方向のはみ出しを遮断
+   - コンテナは width:100% + max-width で、画面幅いっぱいに広がる
+   - テーブルは .table-wrap の中でだけ横スクロールさせる
+   - 長いURL・出典テキストは anywhere で折り返す */
+*,*::before,*::after{box-sizing:border-box}
+html{width:100%;max-width:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;margin:0;padding:0;width:100%;max-width:100%;overflow-x:hidden;background:#0b0f14;color:#f2f2f2;line-height:1.6}
+img,svg,video{max-width:100%;height:auto}
+a{color:#8ecbff;overflow-wrap:anywhere}
+.wrap{width:100%;max-width:960px;margin:0 auto;padding:16px}
+header.site-head .wrap,main .wrap,footer .wrap{padding-top:16px;padding-bottom:16px}
+h1{font-size:1.6rem;margin:.4em 0}
+h2{border-bottom:2px solid #d4af37;padding-bottom:6px}
+.card{background:#161d27;border:1px solid #2a3442;border-radius:12px;padding:14px;margin:10px 0;width:100%}
+.price{font-size:1.5rem;font-weight:800;color:#ffd75e;overflow-wrap:anywhere}
+.small{font-size:.85rem;color:#b8c0cc;overflow-wrap:anywhere}
+.tab{margin:24px 0}
+/* スクロールロック（sticky）メニュー */
+.site-nav{position:sticky;top:0;z-index:100;background:rgba(11,15,20,.97);border-bottom:1px solid #2a3442}
+.site-nav .nav-inner{width:100%;max-width:960px;margin:0 auto;padding:10px 16px;display:flex;gap:6px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.site-nav .nav-inner::-webkit-scrollbar{display:none}
+.site-nav a{flex:0 0 auto;display:inline-block;padding:8px 12px;border-radius:999px;background:#161d27;border:1px solid #2a3442;color:#f2f2f2;text-decoration:none;font-size:.92rem}
+.site-nav a[aria-current="page"]{background:#d4af37;color:#111;font-weight:700;border-color:#d4af37}
+.site-nav a:active{opacity:.8}
+.ad-slot{border:1px dashed #3a4656;border-radius:12px;padding:18px;margin:16px 0;text-align:center;color:#8a94a3;font-size:.85rem;background:#10161e;width:100%}
+.link-card{display:flex;gap:12px;align-items:flex-start}
+.link-card img{width:64px;height:64px;object-fit:cover;border-radius:8px;flex-shrink:0}
+.link-card .body{flex:1;min-width:0}
+.btn{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:8px;background:#d4af37;color:#111;font-weight:700;text-decoration:none}
+.btn-sub{display:inline-block;margin-top:6px;padding:6px 10px;border-radius:8px;background:#232f3f;color:#f2f2f2;border:1px solid #3a4656;cursor:pointer}
+footer nav a{margin-right:14px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.stat{background:#161d27;border:1px solid #2a3442;border-radius:10px;padding:8px 12px;font-size:.9rem}
+.stat strong{color:#ffd75e;font-size:1.05rem}
+.controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.controls input,.controls select{background:#10161e;color:#f2f2f2;border:1px solid #3a4656;border-radius:8px;padding:8px 10px;font-size:1rem;flex:1 1 180px;min-width:0;width:100%}
+.controls .btn-sub{flex:0 0 auto}
+.diff-up{color:#ff8a8a}.diff-down{color:#8ecbff}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{border-bottom:1px solid #2a3442;padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+details{margin-top:8px} summary{cursor:pointer;color:#8ecbff}
+.badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.78rem;font-weight:700}
+.badge-leak{background:#3a2f10;color:#ffd75e}.badge-official{background:#10382a;color:#7fe0b0}.badge-none{background:#232f3f;color:#b8c0cc}
+.badge-new{background:#5a1420;color:#ffb3ba}.badge-soon{background:#5a3a10;color:#ffd75e}
+.alert-row{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.page-cards{display:grid;grid-template-columns:1fr;gap:10px;margin:16px 0}
+@media (min-width:640px){.page-cards{grid-template-columns:1fr 1fr}}
+.page-card{display:block;background:#161d27;border:1px solid #2a3442;border-radius:12px;padding:16px;color:#f2f2f2;text-decoration:none}
+.page-card strong{display:block;font-size:1.1rem;color:#ffd75e;margin-bottom:4px}
+.page-card span{font-size:.9rem;color:#b8c0cc}

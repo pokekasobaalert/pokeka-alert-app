@@ -3,7 +3,16 @@
 作成日：2026-12-08。現行のMuse内アプリ（アラートアプリ非公開版、slug: `pokekaboxxiang-chang-yu-yue-arato`）は保存型（web_fullstack）のため公開リンクが作れない。公開版はこのファイルを外部ホスティング（Cloudflare Pages）にデプロイしている。公開URL：https://pokeka-alert-app.pages.dev/、GitHub：pokekasobaalert/pokeka-alert-app（main）。
 
 ## ファイル
-- `index.html` — 公開ページ。BOXと限定セットを分けて表示し、`data/data.json` を読み込む。広告枠（準備中）2か所、おすすめリンク（サムネイル付き・クリック可能）、フッターに法務ページへのリンクあり。
+- `index.html` — トップページ。「今日やること」（抽選一覧）＋注目BOX上位3件＋各ページへの導線カードのみ。
+- `box.html` — BOX相場ページ（BOXだけ、検索・並び替え付き）。
+- `limited.html` — 限定セットページ（限定セットだけ、検索・並び替え付き）。
+- `checker.html` — 高額限定セット買取チェッカーページ。
+- `events.html` — 抽選・再販の締切＋新弾発売予定表のページ。
+- `alert.html` — アラート登録ページ（localStorage保存）。
+- `links.html` — おすすめリンク（サムネイル付き・クリック可能、※PR表記）＋出典一覧のページ。
+- `assets/style.css` — 全ページ共通スタイル。レスポンシブ対策（box-sizing、幅100%、横はみ出し遮断、テーブルはラッパー内スクロール）と、sticky固定メニュー（`.site-nav`）を含む。
+- `assets/app.js` — 全ページ共通スクリプト。`data/data.json` を読み込み、ページごとに必要な部分だけ描画する。
+- 全ページ共通：上部に sticky 固定メニュー（トップ／BOX相場／限定セット／買取チェッカー／抽選・新弾／アラート登録／おすすめ）。法務4ページにも同じメニューを設置。
 - `data/data.json` — 2026-12-08に確認済みの値を収録。価格は推測で埋めていない（未確認は「未確認」表示）。
 - `privacy.html` — プライバシーポリシー（個人情報の収集なし、広告・Cookie、アフィリエイト開示）。
 - `disclaimer.html` — 免責事項（価格は参考値、出典と確認時点、転売を推奨しない、商標）。
@@ -16,11 +25,12 @@
 - 完了（2026-12-08 23:21〜）：非公開版の最新データ（2026-12-08 22:21時点、getdashboard取得値）との同期。data.json を再生成：BOX10件（30th 18,900円、MEGAドリームex 11,500円、メガシンフォニア 7,400円、ハドウシーカー 6,800円を含む。ハドウシーカーの定価は未確認のまま）、限定セット25件、抽選8件、店舗別価格46件、買取チェッカー17商品、出典台帳28件、定価確認31/35件（未確認は推測で埋めず「未確認」表示）。
   - 件数の注記：非公開版の表示は BOX10件・限定セット26件・抽選9件だが、公開版では表記ゆれの重複（ヨコハマスペシャルBOXの2表記など）を1件に統合したため限定セット25件、抽選はDBの8件をそのまま掲載。イオン抽選の訂正（対象はムニキスゼロ／ニンジャスピナー／ハドウシーカー、30thではない）は維持。
 - 完了：index.html へのセクション追加。アラート登録（localStorage保存、掲載商品プルダウン＋自由入力。非公開版の189商品プルダウンの完全な移植ではなく、掲載40商品＋自由入力で同等機能とした）、高額限定セット買取チェッカー（店舗別比較・最高買取・掲載なしの注記）、抽選表示（締切間近バッジ付き）、新弾予定表（リーク・予想と公式発表を分離）、検索・並び替え・前回比・倍率表示、最終更新日時と件数の表示。
+- 完了（2026-12-08 23:30〜）：ページ分けとレスポンシブ修正。①スマホで縮小すると内容が左に細く寄り右が空白になる問題への対策として、共通CSS（assets/style.css）で box-sizing・幅100%・横はみ出し遮断・テーブルのラッパー内スクロール・長い出典テキストの折り返しを全ページに適用。②1ページ構成をやめ、トップ／BOX相場／限定セット／買取チェッカー／抽選・新弾／アラート登録／おすすめの7ページに完全分割（data.jsonは共通読込）。③全ページ上部に sticky 固定メニューを設置し、スクロール中でもページ間移動できるようにした。ローカルサーバーで全ページ200応答・JS構文チェック・data.json無変更（md5一致）を確認済み。
 - AdSense は未申込。申込は公開後の予定（プライバシーポリシーには広告掲載予定とCookieについて記載済み）。
 
 ## push対象ファイルと方法（2026-12-08時点・pushは親が実施）
-- テキスト（GitHubコネクタ push-files で送信可）：`index.html`、`data/data.json`、`privacy.html`、`disclaimer.html`、`about.html`、`contact.html`、`README.md`
-- バイナリ（push-files では送信不可）：`assets/recommended-eyesrail.jpg`、`assets/recommended-ohstore.jpg`、`assets/recommended-kotakasi.jpg`、`assets/recommended-toyger.jpg`（各64×64 JPEG、約2KB）
+- テキスト（GitHubコネクタ push-files で送信可）：`index.html`、`box.html`、`limited.html`、`checker.html`、`events.html`、`alert.html`、`links.html`、`assets/style.css`、`assets/app.js`、`data/data.json`、`privacy.html`、`disclaimer.html`、`about.html`、`contact.html`、`README.md`（計15件）
+- バイナリ（push-files では送信不可・push対象に含めない）：`assets/recommended-eyesrail.jpg`、`assets/recommended-ohstore.jpg`、`assets/recommended-kotakasi.jpg`、`assets/recommended-toyger.jpg`（各64×64 JPEG、約2KB）
   - 画像が無くてもページは崩れない：index.html のサムネイル img には `onerror="this.remove()"` を付けてあり、読み込めなければ画像だけが消える。
   - 画像も載せる場合は、git コマンドでの直接 push、または GitHub ウェブ画面からのアップロードが必要。
 
