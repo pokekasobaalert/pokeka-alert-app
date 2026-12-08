@@ -2,27 +2,28 @@
  "meta": {
   "app": "ポケカBOX相場・予約アラート（アラートアプリ公開版）",
   "as_of": "2026-12-09",
-  "updated_at_label": "2026年12月9日 精度向上アップデート（定価・相場を出典つきで拡充）",
-  "last_refresh_at": "2026-12-08T15:07:49.005384Z",
-  "last_status": "定価: 公式1パック価格×BOX入りパック数（＋発売当時の消費税）の換算をSM以前まで拡大し、ポケモンカード151の定価5,800円を新規掲載、ブラックボルト／ホワイトフレアの定価を5,400円→5,800円に訂正。相場: PRICE BASE取引相場目安一覧（2026年12月08日現在）でSV・S・SM・XY・BWを拡充",
+  "updated_at_label": "2026年12月9日 参照サイト拡大アップデート（カードラッシュ買取を追加・参照店舗を個別化）",
+  "last_refresh_at": "2026-12-08T15:15:41.710926+00:00",
+  "last_status": "参照サイトをポケカ取扱ネットショップほぼ網羅まで拡大：買取参照店舗を個別レジストリ化（カードラッシュは買取表を直接取得しBOX11件・限定5件の買取とチェッカー13商品分を追加）。X（Twitter）アカウントを出典とする価格データは元々無く、「買取X」は集約サイト名であることを確認済み。今後もX投稿は価格の出典にしない。",
   "counts": {
    "boxes": 189,
    "limited_sets": 25,
    "events": 8,
-   "store_prices": 46,
+   "store_prices": 59,
    "buyback_checker_products": 17,
    "list_price_confirmed": 189,
    "list_price_total": 214,
-   "boxes_with_buyback": 135,
-   "limited_with_buyback": 15,
+   "boxes_with_buyback": 146,
+   "limited_with_buyback": 20,
    "boxes_with_market": 141,
    "limited_with_market": 14
   },
-  "buyback_reference_stores": 35,
+  "buyback_reference_stores": 36,
   "note": "価格は推測で埋めていません。未確認のものは「未確認」と表示します。定価はポケモンセンターオンラインで売られていた価格を基本とし、確認できないものは出典付き希望小売価格として区別します。BOXと限定セットは混ぜず、別々に表示します。",
   "sync_note": "非公開版の表示件数（BOX10件・限定セット26件・抽選9件表示）とは集計方法が異なります。公開版では表記ゆれの重複（例：ヨコハマスペシャルBOXの2表記）を1件に統合し、抽選はDBの8件をそのまま掲載しています。",
   "release_date_note": "発売日は2026年12月8日に発売日一覧（PRICE BASE「ポケモンカード歴代パック一覧」等）と公式ページで確認しました。BOX10件は全件確認済み、限定セットは25件中24件を確認済みで、コンゴウ団 スペシャルセットのみ発売日未確認のため「発売日未確認」と表示しています。ハドウシーカーの定価6,000円はポケモンセンターオンライン公式商品ページ（2026年12月8日確認）で確認しました。",
-  "catalog_note": "BOXはPRICE BASE「ポケモンカード歴代パック一覧」（公式商品情報ベース・全189商品）の発売順。買取価格は買取X（集約）の最高買取価格とトレカの地図の買取相場から付け、出典・確認時点を併記。定価は公式1パック価格×BOX入数の換算（トレカ日和 定価一覧経由）を含む。確認できない項目は「未確認」と明記し、推測では埋めていない。 2026年12月9日: 定価は公式1パック価格とBOX入りパック数から換算したもの（算出方法を各商品の出典欄に明記）をSM以前の旧シリーズまで拡大。相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」（2026年12月08日現在、PRICE BASE独自調査の取引相場目安）をSV・S・SM・XY・BWに適用。入りパック数が確認できない商品（eシリーズ・初代・コンセプトパック類・ロストリンク等）は推測で埋めず「未確認」のまま。"
+  "catalog_note": "BOXはPRICE BASE「ポケモンカード歴代パック一覧」（公式商品情報ベース・全189商品）の発売順。買取価格は買取X（集約）の最高買取価格とトレカの地図の買取相場から付け、出典・確認時点を併記。定価は公式1パック価格×BOX入数の換算（トレカ日和 定価一覧経由）を含む。確認できない項目は「未確認」と明記し、推測では埋めていない。 2026年12月9日: 定価は公式1パック価格とBOX入りパック数から換算したもの（算出方法を各商品の出典欄に明記）をSM以前の旧シリーズまで拡大。相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」（2026年12月08日現在、PRICE BASE独自調査の取引相場目安）をSV・S・SM・XY・BWに適用。入りパック数が確認できない商品（eシリーズ・初代・コンセプトパック類・ロストリンク等）は推測で埋めず「未確認」のまま。",
+  "x_policy": "価格データの出典にX（Twitter）のアカウント投稿は使わない（2026年12月9日・ユーザー指示）。X投稿でしか買取表を出していない店舗（例：トレカキャンプ）は未取得として記録する。"
  },
  "boxes": [
   {
@@ -2325,7 +2326,7 @@
    "list_price": 4400,
    "list_price_source": "ムービースペシャルパック1パック220円（税込）×20パックで換算（メーカー希望小売価格200円＋税、BOX20パック入りを複数出典で確認、2026年12月9日確認）",
    "market_price": 100000,
-   "buyback_price": null,
+   "buyback_price": 90000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 22.73,
@@ -2333,7 +2334,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "ミラクルツイン",
@@ -2476,7 +2480,7 @@
    "list_price": 3150,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税5%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 150000,
-   "buyback_price": null,
+   "buyback_price": 150000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 47.62,
@@ -2484,7 +2488,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "ワイルドブレイズ",
@@ -2517,7 +2524,7 @@
    "list_price": 3240,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税8%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 280000,
-   "buyback_price": null,
+   "buyback_price": 280000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 86.42,
@@ -2525,7 +2532,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "ファントムゲート",
@@ -2621,7 +2631,7 @@
    "list_price": 3240,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税8%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 640000,
-   "buyback_price": null,
+   "buyback_price": 300000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 197.53,
@@ -2629,7 +2639,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "バンデットリング",
@@ -2992,7 +3005,7 @@
    "list_price": 3150,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税5%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 400000,
-   "buyback_price": null,
+   "buyback_price": 400000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 126.98,
@@ -3000,7 +3013,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "ヘイルブリザード",
@@ -3011,7 +3027,7 @@
    "list_price": 3150,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税5%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 250000,
-   "buyback_price": null,
+   "buyback_price": 250000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 79.37,
@@ -3019,7 +3035,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "ダークラッシュ",
@@ -3074,7 +3093,7 @@
    "list_price": 3150,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税5%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 420000,
-   "buyback_price": null,
+   "buyback_price": 420000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 133.33,
@@ -3082,7 +3101,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "リューノブレード",
@@ -3153,7 +3175,7 @@
    "list_price": 3150,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税5%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 1100000,
-   "buyback_price": null,
+   "buyback_price": 370000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 349.21,
@@ -3161,7 +3183,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "ラセンフォース",
@@ -3213,7 +3238,7 @@
    "list_price": null,
    "list_price_source": null,
    "market_price": 1400000,
-   "buyback_price": null,
+   "buyback_price": 1400000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": null,
@@ -3221,7 +3246,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "メガロキャノン",
@@ -3232,7 +3260,7 @@
    "list_price": 3150,
    "list_price_source": "ポケモンカード公式の1パック150円（税抜）×20パック＋消費税5%（発売当時）で換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 400000,
-   "buyback_price": null,
+   "buyback_price": 240000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 126.98,
@@ -3240,7 +3268,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "EXバトルブースト",
@@ -3251,7 +3282,7 @@
    "list_price": null,
    "list_price_source": null,
    "market_price": 500000,
-   "buyback_price": null,
+   "buyback_price": 500000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": null,
@@ -3259,7 +3290,10 @@
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
    "as_of": "2026年12月08日現在",
-   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。"
+   "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "ハートゴールドコレクション",
@@ -4268,9 +4302,12 @@
    "as_of": "2026-12-05",
    "checked_at": "2026-12-05",
    "note": "買取価格230,000円（おたちゅう、2026-12-05更新）。販売相場・定価は未確認のため表示していません。",
-   "buyback_price": 230000,
+   "buyback_price": 380000,
    "release_date": "2019-05-31",
-   "release_date_label": "2019年5月31日発売"
+   "release_date_label": "2019年5月31日発売",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "イーブイヒーローズ イーブイズセット",
@@ -4291,12 +4328,12 @@
    "as_of": "12/5",
    "checked_at": "2026-12-08",
    "note": "最高買取190,000円。詳しくは買取チェッカーをご覧ください。",
-   "buyback_price": 190000,
+   "buyback_price": 230000,
    "release_date": "2021-05-28",
    "release_date_label": "2021年5月28日発売",
-   "buyback_source": "otachu-akiba.com",
-   "buyback_source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-   "buyback_as_of": "12/5"
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "25th ANNIVERSARY GOLDEN BOX",
@@ -4317,9 +4354,12 @@
    "as_of": null,
    "checked_at": "2026-12-08",
    "note": "買取は未確認。詳しくは買取チェッカーをご覧ください。",
-   "buyback_price": null,
+   "buyback_price": 145000,
    "release_date": "2021-10-22",
-   "release_date_label": "2021年10月22日発売"
+   "release_date_label": "2021年10月22日発売",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "オルタージェネシス ポケモンセンター限定セット",
@@ -4360,9 +4400,12 @@
    "as_of": "2026-12-05",
    "checked_at": "2026-12-05",
    "note": "買取価格110,000円（おたちゅう、2026-12-05更新）。販売相場・定価は未確認のため表示していません。",
-   "buyback_price": 110000,
+   "buyback_price": 180000,
    "release_date": "2018-12-07",
-   "release_date_label": "2018年12月7日発売"
+   "release_date_label": "2018年12月7日発売",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "プレミアムトレーナーボックス サン＆ムーン",
@@ -4377,9 +4420,12 @@
    "as_of": "2026-12-05",
    "checked_at": "2026-12-05",
    "note": "買取価格90,000円（おたちゅう、2026-12-05更新）。販売相場・定価は未確認のため表示していません。",
-   "buyback_price": 90000,
+   "buyback_price": 130000,
    "release_date": "2016-12-09",
-   "release_date_label": "2016年12月9日発売"
+   "release_date_label": "2016年12月9日発売",
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "一撃マスター＆連撃マスター ポケモンセンター・ポケモンストアセット",
@@ -4400,12 +4446,12 @@
    "as_of": "12/5",
    "checked_at": "2026-12-08",
    "note": "最高買取80,000円。詳しくは買取チェッカーをご覧ください。",
-   "buyback_price": 80000,
+   "buyback_price": 100000,
    "release_date": "2021-01-22",
    "release_date_label": "2021年1月22日発売",
-   "buyback_source": "otachu-akiba.com",
-   "buyback_source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-   "buyback_as_of": "12/5"
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "仰天のボルテッカー ポケモンセンター・ポケモンストアセット",
@@ -4426,12 +4472,12 @@
    "as_of": "12/5",
    "checked_at": "2026-12-08",
    "note": "最高買取70,000円。詳しくは買取チェッカーをご覧ください。",
-   "buyback_price": 70000,
+   "buyback_price": 95000,
    "release_date": "2020-09-18",
    "release_date_label": "2020年9月18日発売",
-   "buyback_source": "otachu-akiba.com",
-   "buyback_source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-   "buyback_as_of": "12/5"
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "禁断の光 ポケモンセンター限定セット",
@@ -4453,10 +4499,10 @@
    "checked_at": "2026-12-08",
    "release_date": "2018-03-02",
    "release_date_label": "2018年3月2日発売",
-   "buyback_price": 60000,
-   "buyback_source": "otachu-akiba.com",
-   "buyback_source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-   "buyback_as_of": "12/5"
+   "buyback_price": 200000,
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "30th CELEBRATION FUTURISTIC BOX",
@@ -4529,7 +4575,10 @@
    "checked_at": "2026-12-08",
    "release_date": "2021-10-22",
    "release_date_label": "2021年10月22日発売",
-   "buyback_price": null
+   "buyback_price": 27000,
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "メガブレイブ ポケモンセンターセット",
@@ -4626,7 +4675,10 @@
    "checked_at": "2026-12-08",
    "release_date": "2023-06-16",
    "release_date_label": "2023年6月16日発売",
-   "buyback_price": null
+   "buyback_price": 10000,
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "151 カードファイルセット モンスターボール",
@@ -4648,7 +4700,10 @@
    "checked_at": "2026-12-08",
    "release_date": "2023-06-16",
    "release_date_label": "2023年6月16日発売",
-   "buyback_price": null
+   "buyback_price": 9500,
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "コンゴウ団 スペシャルセット",
@@ -4670,7 +4725,10 @@
    "checked_at": "2026-12-08",
    "release_date": null,
    "release_date_label": "発売日未確認",
-   "buyback_price": null
+   "buyback_price": 7000,
+   "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
+   "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "buyback_as_of": "2026年12月9日確認・未開封BOX買取価格"
   },
   {
    "name": "イオン限定スペシャルパック「ウルトラムーン」",
@@ -5360,6 +5418,163 @@
    "list_price_source_name": "ポケモンセンターオンライン",
    "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/booster-packs/?srule=top-new-product",
    "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "ポケモンセンタートウキョーDX スペシャルBOX",
+   "store": "カードラッシュ",
+   "price": 420000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 2860,
+   "list_price_source_name": "appraiser8.jp",
+   "list_price_source_url": "https://appraiser8.jp/column/057/",
+   "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "ポケモンセンターヨコハマ スペシャルBOX",
+   "store": "カードラッシュ",
+   "price": 500000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 3135,
+   "list_price_source_name": "appraiser8.jp",
+   "list_price_source_url": "https://appraiser8.jp/column/057/",
+   "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "ミラクルツイン ポケモンセンター限定セット",
+   "store": "カードラッシュ",
+   "price": 380000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格"
+  },
+  {
+   "product": "イーブイヒーローズ イーブイズセット",
+   "store": "カードラッシュ",
+   "price": 230000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 11330,
+   "list_price_source_name": "ポケモンカード公式サイト",
+   "list_price_source_url": "https://www.pokemon-card.com/info/2021/20210504_002922.html",
+   "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "25th ANNIVERSARY GOLDEN BOX",
+   "store": "カードラッシュ",
+   "price": 145000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 17600,
+   "list_price_source_name": "cardchusen.com",
+   "list_price_source_url": "https://www.cardchusen.com/box-souba/25th-anniversary-collection-kaitori",
+   "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "オルタージェネシス ポケモンセンター限定セット",
+   "store": "カードラッシュ",
+   "price": 120000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 10000,
+   "list_price_source_name": "ポケモンカードゲーム公式",
+   "list_price_source_url": "http://www.pokemon-card.com/ex/sm12/",
+   "list_price_checked_label": "2026年12月8日確認（公式発表は10,000円・税抜）"
+  },
+  {
+   "product": "プレミアムトレーナーボックス TAG TEAM GX",
+   "store": "カードラッシュ",
+   "price": 180000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格"
+  },
+  {
+   "product": "プレミアムトレーナーボックス サン＆ムーン",
+   "store": "カードラッシュ",
+   "price": 130000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格"
+  },
+  {
+   "product": "一撃マスター＆連撃マスター ポケモンセンター・ポケモンストアセット",
+   "store": "カードラッシュ",
+   "price": 100000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 11000,
+   "list_price_source_name": "スニーカーダンク",
+   "list_price_source_url": "https://snkrdunk.com/apparels/32861",
+   "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "仰天のボルテッカー ポケモンセンター・ポケモンストアセット",
+   "store": "カードラッシュ",
+   "price": 95000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 11000,
+   "list_price_source_name": "スニーカーダンク",
+   "list_price_source_url": "https://snkrdunk.com/apparels/38681",
+   "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "禁断の光 ポケモンセンター限定セット",
+   "store": "カードラッシュ",
+   "price": 200000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 10000,
+   "list_price_source_name": "ポケモンカードゲーム公式",
+   "list_price_source_url": "https://www.pokemon-card.com/info/2018/20180202_001082.html",
+   "list_price_checked_label": "2026年12月8日確認（公式発表は10,000円・税抜）"
+  },
+  {
+   "product": "メガブレイブ ポケモンセンターセット",
+   "store": "カードラッシュ",
+   "price": 14000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 12800,
+   "list_price_source_name": "ポケモンセンターオンライン公式一覧",
+   "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
+   "list_price_checked_label": "2026年12月8日確認（公式一覧で12,800円）"
+  },
+  {
+   "product": "メガシンフォニア ポケモンセンターセット",
+   "store": "カードラッシュ",
+   "price": 14000,
+   "price_kind": "buyback",
+   "source": "cardrush.media（カードラッシュ買取価格一覧）",
+   "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "as_of": "2026年12月9日確認・未開封BOX買取価格",
+   "list_price": 12800,
+   "list_price_source_name": "ポケモンセンターオンライン公式一覧",
+   "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
+   "list_price_checked_label": "2026年12月8日確認（公式一覧で12,800円）"
   }
  ],
  "buyback_checker": [
@@ -5367,55 +5582,101 @@
    "product": "ポケモンセンタートウキョーDX スペシャルBOX",
    "list_price": 2860,
    "max_buyback": 700000,
-   "min_buyback": 700000,
+   "min_buyback": 420000,
    "market_price": 420000,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "ポケモンセンタートウキョーDX スペシャルBOX",
      "store": "買取X（最高買取）",
      "price": 700000,
      "price_kind": "buyback",
      "source": "kaitorix.app（買取X）",
      "source_url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
-     "as_of": "2026年12月8日確認・2店舗集計"
+     "as_of": "2026年12月8日確認・2店舗集計",
+     "list_price": 2860,
+     "list_price_source_name": "appraiser8.jp",
+     "list_price_source_url": "https://appraiser8.jp/column/057/",
+     "list_price_checked_label": "2026年12月8日確認"
     },
     {
+     "product": "ポケモンセンタートウキョーDX スペシャルBOX",
      "store": "PRICE BASE",
      "price": 420000,
      "price_kind": "market",
      "source": "price-base.com",
      "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
-     "as_of": "2026年12月08日現在"
+     "as_of": "2026年12月08日現在",
+     "list_price": 2860,
+     "list_price_source_name": "appraiser8.jp",
+     "list_price_source_url": "https://appraiser8.jp/column/057/",
+     "list_price_checked_label": "2026年12月8日確認"
+    },
+    {
+     "product": "ポケモンセンタートウキョーDX スペシャルBOX",
+     "store": "カードラッシュ",
+     "price": 420000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 2860,
+     "list_price_source_name": "appraiser8.jp",
+     "list_price_source_url": "https://appraiser8.jp/column/057/",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "ポケモンセンターヨコハマ スペシャルBOX",
    "list_price": 3135,
    "max_buyback": 600000,
-   "min_buyback": 600000,
+   "min_buyback": 500000,
    "market_price": 500000,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "ポケモンセンターヨコハマ スペシャルBOX",
      "store": "買取X（最高買取）",
      "price": 600000,
      "price_kind": "buyback",
      "source": "kaitorix.app（買取X）",
      "source_url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
-     "as_of": "2026年12月8日確認・2店舗集計"
+     "as_of": "2026年12月8日確認・2店舗集計",
+     "list_price": 3135,
+     "list_price_source_name": "appraiser8.jp",
+     "list_price_source_url": "https://appraiser8.jp/column/057/",
+     "list_price_checked_label": "2026年12月8日確認"
     },
     {
+     "product": "ポケモンセンターヨコハマ スペシャルBOX",
      "store": "PRICE BASE",
      "price": 500000,
      "price_kind": "market",
      "source": "price-base.com",
      "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
-     "as_of": "2026年12月08日現在"
+     "as_of": "2026年12月08日現在",
+     "list_price": 3135,
+     "list_price_source_name": "appraiser8.jp",
+     "list_price_source_url": "https://appraiser8.jp/column/057/",
+     "list_price_checked_label": "2026年12月8日確認"
+    },
+    {
+     "product": "ポケモンセンターヨコハマ スペシャルBOX",
+     "store": "カードラッシュ",
+     "price": 500000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 3135,
+     "list_price_source_name": "appraiser8.jp",
+     "list_price_source_url": "https://appraiser8.jp/column/057/",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "ポケモン切手BOX",
@@ -5426,72 +5687,114 @@
    "buyback_store_count": 0,
    "rows": [
     {
+     "product": "ポケモン切手BOX",
      "store": "PRICE BASE",
      "price": 395000,
      "price_kind": "market",
      "source": "price-base.com",
      "source_url": "https://price-base.com/useful/kittebox-market",
-     "as_of": "2026年12月時点・相場目安（最新取引相場価格）"
+     "as_of": "2026年12月時点・相場目安（最新取引相場価格）",
+     "list_price": 4000,
+     "list_price_source_name": "日本郵便",
+     "list_price_source_url": "https://www.post.japanpost.jp/kitte/collection/archive/2021/0825_01/",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "ミラクルツイン ポケモンセンター限定セット",
    "list_price": null,
-   "max_buyback": 230000,
-   "min_buyback": 230000,
+   "max_buyback": 380000,
+   "min_buyback": 380000,
    "market_price": null,
    "buyback_store_count": 1,
    "rows": [
     {
-     "store": "おたちゅう買取情報（2026-12-05更新）",
-     "price": 230000,
+     "product": "ミラクルツイン ポケモンセンター限定セット",
+     "store": "カードラッシュ",
+     "price": 380000,
      "price_kind": "buyback",
-     "source": "おたちゅう買取情報（2026-12-05更新）",
-     "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "2026-12-05"
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格"
     }
    ],
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "イーブイヒーローズ イーブイズセット",
    "list_price": 11330,
-   "max_buyback": 190000,
+   "max_buyback": 230000,
    "min_buyback": 190000,
    "market_price": null,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "イーブイヒーローズ イーブイズセット",
      "store": "おたちゅう",
      "price": 190000,
      "price_kind": "buyback",
      "source": "otachu-akiba.com",
      "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "12/5"
+     "as_of": "12/5",
+     "list_price": 11330,
+     "list_price_source_name": "ポケモンカード公式サイト",
+     "list_price_source_url": "https://www.pokemon-card.com/info/2021/20210504_002922.html",
+     "list_price_checked_label": "2026年12月8日確認"
+    },
+    {
+     "product": "イーブイヒーローズ イーブイズセット",
+     "store": "カードラッシュ",
+     "price": 230000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 11330,
+     "list_price_source_name": "ポケモンカード公式サイト",
+     "list_price_source_url": "https://www.pokemon-card.com/info/2021/20210504_002922.html",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "25th ANNIVERSARY GOLDEN BOX",
    "list_price": 17600,
-   "max_buyback": null,
-   "min_buyback": null,
+   "max_buyback": 145000,
+   "min_buyback": 145000,
    "market_price": 150000,
-   "buyback_store_count": 0,
+   "buyback_store_count": 1,
    "rows": [
     {
+     "product": "25th ANNIVERSARY GOLDEN BOX",
      "store": "PRICE BASE",
      "price": 150000,
      "price_kind": "market",
      "source": "price-base.com",
      "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
-     "as_of": null
+     "as_of": null,
+     "list_price": 17600,
+     "list_price_source_name": "cardchusen.com",
+     "list_price_source_url": "https://www.cardchusen.com/box-souba/25th-anniversary-collection-kaitori",
+     "list_price_checked_label": "2026年12月8日確認"
+    },
+    {
+     "product": "25th ANNIVERSARY GOLDEN BOX",
+     "store": "カードラッシュ",
+     "price": 145000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 17600,
+     "list_price_source_name": "cardchusen.com",
+     "list_price_source_url": "https://www.cardchusen.com/box-souba/25th-anniversary-collection-kaitori",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "オルタージェネシス ポケモンセンター限定セット",
@@ -5499,113 +5802,187 @@
    "max_buyback": 120000,
    "min_buyback": 120000,
    "market_price": null,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "オルタージェネシス ポケモンセンター限定セット",
      "store": "おたちゅう",
      "price": 120000,
      "price_kind": "buyback",
      "source": "otachu-akiba.com",
      "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "12/5"
+     "as_of": "12/5",
+     "list_price": 10000,
+     "list_price_source_name": "ポケモンカードゲーム公式",
+     "list_price_source_url": "http://www.pokemon-card.com/ex/sm12/",
+     "list_price_checked_label": "2026年12月8日確認（公式発表は10,000円・税抜）"
+    },
+    {
+     "product": "オルタージェネシス ポケモンセンター限定セット",
+     "store": "カードラッシュ",
+     "price": 120000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 10000,
+     "list_price_source_name": "ポケモンカードゲーム公式",
+     "list_price_source_url": "http://www.pokemon-card.com/ex/sm12/",
+     "list_price_checked_label": "2026年12月8日確認（公式発表は10,000円・税抜）"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "プレミアムトレーナーボックス TAG TEAM GX",
    "list_price": null,
-   "max_buyback": 110000,
-   "min_buyback": 110000,
+   "max_buyback": 180000,
+   "min_buyback": 180000,
    "market_price": null,
    "buyback_store_count": 1,
    "rows": [
     {
-     "store": "おたちゅう買取情報（2026-12-05更新）",
-     "price": 110000,
+     "product": "プレミアムトレーナーボックス TAG TEAM GX",
+     "store": "カードラッシュ",
+     "price": 180000,
      "price_kind": "buyback",
-     "source": "おたちゅう買取情報（2026-12-05更新）",
-     "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "2026-12-05"
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格"
     }
    ],
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "プレミアムトレーナーボックス サン＆ムーン",
    "list_price": null,
-   "max_buyback": 90000,
-   "min_buyback": 90000,
+   "max_buyback": 130000,
+   "min_buyback": 130000,
    "market_price": null,
    "buyback_store_count": 1,
    "rows": [
     {
-     "store": "おたちゅう買取情報（2026-12-05更新）",
-     "price": 90000,
+     "product": "プレミアムトレーナーボックス サン＆ムーン",
+     "store": "カードラッシュ",
+     "price": 130000,
      "price_kind": "buyback",
-     "source": "おたちゅう買取情報（2026-12-05更新）",
-     "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "2026-12-05"
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格"
     }
    ],
-   "checked_at": "2026-12-05"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "一撃マスター＆連撃マスター ポケモンセンター・ポケモンストアセット",
    "list_price": 11000,
-   "max_buyback": 80000,
+   "max_buyback": 100000,
    "min_buyback": 80000,
    "market_price": null,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "一撃マスター＆連撃マスター ポケモンセンター・ポケモンストアセット",
      "store": "おたちゅう",
      "price": 80000,
      "price_kind": "buyback",
      "source": "otachu-akiba.com",
      "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "12/5"
+     "as_of": "12/5",
+     "list_price": 11000,
+     "list_price_source_name": "スニーカーダンク",
+     "list_price_source_url": "https://snkrdunk.com/apparels/32861",
+     "list_price_checked_label": "2026年12月8日確認"
+    },
+    {
+     "product": "一撃マスター＆連撃マスター ポケモンセンター・ポケモンストアセット",
+     "store": "カードラッシュ",
+     "price": 100000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 11000,
+     "list_price_source_name": "スニーカーダンク",
+     "list_price_source_url": "https://snkrdunk.com/apparels/32861",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "仰天のボルテッカー ポケモンセンター・ポケモンストアセット",
    "list_price": 11000,
-   "max_buyback": 70000,
+   "max_buyback": 95000,
    "min_buyback": 70000,
    "market_price": null,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "仰天のボルテッカー ポケモンセンター・ポケモンストアセット",
      "store": "おたちゅう",
      "price": 70000,
      "price_kind": "buyback",
      "source": "otachu-akiba.com",
      "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "12/5"
+     "as_of": "12/5",
+     "list_price": 11000,
+     "list_price_source_name": "スニーカーダンク",
+     "list_price_source_url": "https://snkrdunk.com/apparels/38681",
+     "list_price_checked_label": "2026年12月8日確認"
+    },
+    {
+     "product": "仰天のボルテッカー ポケモンセンター・ポケモンストアセット",
+     "store": "カードラッシュ",
+     "price": 95000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 11000,
+     "list_price_source_name": "スニーカーダンク",
+     "list_price_source_url": "https://snkrdunk.com/apparels/38681",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "禁断の光 ポケモンセンター限定セット",
    "list_price": 10000,
-   "max_buyback": 60000,
+   "max_buyback": 200000,
    "min_buyback": 60000,
    "market_price": null,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "禁断の光 ポケモンセンター限定セット",
      "store": "おたちゅう",
      "price": 60000,
      "price_kind": "buyback",
      "source": "otachu-akiba.com",
      "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "12/5"
+     "as_of": "12/5",
+     "list_price": 10000,
+     "list_price_source_name": "ポケモンカードゲーム公式",
+     "list_price_source_url": "https://www.pokemon-card.com/info/2018/20180202_001082.html",
+     "list_price_checked_label": "2026年12月8日確認（公式発表は10,000円・税抜）"
+    },
+    {
+     "product": "禁断の光 ポケモンセンター限定セット",
+     "store": "カードラッシュ",
+     "price": 200000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 10000,
+     "list_price_source_name": "ポケモンカードゲーム公式",
+     "list_price_source_url": "https://www.pokemon-card.com/info/2018/20180202_001082.html",
+     "list_price_checked_label": "2026年12月8日確認（公式発表は10,000円・税抜）"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "30th CELEBRATION FUTURISTIC BOX",
@@ -5616,23 +5993,33 @@
    "buyback_store_count": 1,
    "rows": [
     {
+     "product": "30th CELEBRATION FUTURISTIC BOX",
      "store": "スニーカーダンク",
      "price": 48000,
      "price_kind": "buyback",
      "source": "snkrdunk.com",
      "source_url": "https://snkrdunk.com/articles/33089/",
-     "as_of": "2026.11.27"
+     "as_of": "2026.11.27",
+     "list_price": 27500,
+     "list_price_source_name": "ポケモンセンターオンライン",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+     "list_price_checked_label": "2026年12月8日確認"
     },
     {
+     "product": "30th CELEBRATION FUTURISTIC BOX",
      "store": "スニーカーダンク",
      "price": 47198,
      "price_kind": "market",
      "source": "note.com",
      "source_url": "https://note.com/safe_ixia7206/n/nc0f9f4764075",
-     "as_of": "2026年11月30日時点"
+     "as_of": "2026年11月30日時点",
+     "list_price": 27500,
+     "list_price_source_name": "ポケモンセンターオンライン",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "サン＆ムーン スターターセット雷のサンダースGX デラックスセット",
@@ -5643,34 +6030,57 @@
    "buyback_store_count": 1,
    "rows": [
     {
+     "product": "サン＆ムーン スターターセット雷のサンダースGX デラックスセット",
      "store": "おたちゅう",
      "price": 35000,
      "price_kind": "buyback",
      "source": "otachu-akiba.com",
      "source_url": "https://otachu-akiba.com/1gocard/buying_price/pokemon-card-game/",
-     "as_of": "12/5"
+     "as_of": "12/5",
+     "list_price": 3000,
+     "list_price_source_name": "ポケモンカードゲーム公式",
+     "list_price_source_url": "https://www.pokemon-card.com/info/2018/20181112_001474.html",
+     "list_price_checked_label": "2026年12月8日確認（公式発表は3,000円・税抜）"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "メガブレイブ ポケモンセンターセット",
    "list_price": 12800,
    "max_buyback": 15000,
-   "min_buyback": 15000,
+   "min_buyback": 14000,
    "market_price": null,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "メガブレイブ ポケモンセンターセット",
      "store": "買取X（最高買取）",
      "price": 15000,
      "price_kind": "buyback",
      "source": "kaitorix.app（買取X）",
      "source_url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
-     "as_of": "2026年12月8日確認・13店舗集計"
+     "as_of": "2026年12月8日確認・13店舗集計",
+     "list_price": 12800,
+     "list_price_source_name": "ポケモンセンターオンライン公式一覧",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
+     "list_price_checked_label": "2026年12月8日確認（公式一覧で12,800円）"
+    },
+    {
+     "product": "メガブレイブ ポケモンセンターセット",
+     "store": "カードラッシュ",
+     "price": 14000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 12800,
+     "list_price_source_name": "ポケモンセンターオンライン公式一覧",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
+     "list_price_checked_label": "2026年12月8日確認（公式一覧で12,800円）"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "メガシンフォニア ポケモンセンターセット",
@@ -5678,37 +6088,46 @@
    "max_buyback": 14000,
    "min_buyback": 14000,
    "market_price": null,
-   "buyback_store_count": 1,
+   "buyback_store_count": 2,
    "rows": [
     {
+     "product": "メガシンフォニア ポケモンセンターセット",
      "store": "買取X（最高買取）",
      "price": 14000,
      "price_kind": "buyback",
      "source": "kaitorix.app（買取X）",
      "source_url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
-     "as_of": "2026年12月8日確認・13店舗集計"
+     "as_of": "2026年12月8日確認・13店舗集計",
+     "list_price": 12800,
+     "list_price_source_name": "ポケモンセンターオンライン公式一覧",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
+     "list_price_checked_label": "2026年12月8日確認（公式一覧で12,800円）"
+    },
+    {
+     "product": "メガシンフォニア ポケモンセンターセット",
+     "store": "カードラッシュ",
+     "price": 14000,
+     "price_kind": "buyback",
+     "source": "cardrush.media（カードラッシュ買取価格一覧）",
+     "source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+     "as_of": "2026年12月9日確認・未開封BOX買取価格",
+     "list_price": 12800,
+     "list_price_source_name": "ポケモンセンターオンライン公式一覧",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
+     "list_price_checked_label": "2026年12月8日確認（公式一覧で12,800円）"
     }
    ],
-   "checked_at": "2026-12-08"
+   "checked_at": "2026-12-09"
   },
   {
    "product": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
    "list_price": 6200,
-   "max_buyback": 9000,
-   "min_buyback": 9000,
+   "max_buyback": null,
+   "min_buyback": null,
    "market_price": 11000,
-   "buyback_store_count": 1,
-   "rows": [
-    {
-     "store": "スニーカーダンク（2026-12-02時点）",
-     "price": 9000,
-     "price_kind": "buyback",
-     "source": "スニーカーダンク（2026-12-02時点）",
-     "source_url": "https://snkrdunk.com/articles/33089/",
-     "as_of": "2026-12-02"
-    }
-   ],
-   "checked_at": "2026-12-02"
+   "buyback_store_count": 0,
+   "rows": [],
+   "checked_at": "2026-12-09"
   }
  ],
  "events": [
@@ -6259,32 +6678,276 @@
    "checked_label": "2026年12月8日確認"
   },
   {
-   "name": "駿河屋・トレカキャンプ・トレコロ・magi・晴れる屋2・遊々亭・カーナベル",
+   "name": "カードラッシュ",
+   "category": "buyback",
+   "url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "role": "未開封BOX・パックの買取価格一覧をテキストで公開。今回、未取得だったBOX11件・限定セット5件と、買取チェッカー13商品の買取価格を追加した。",
+   "checked_label": "2026年12月9日確認",
+   "status": "取得済み"
+  },
+  {
+   "name": "magi",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "公式はアプリ内フリマ価格。買取価格は買取X（集約）が店舗別に毎日収集しており、その値で確認する（例：覚醒の勇者BOXの最高買取205,000円はmagi、2026年12月8日更新分）。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "晴れる屋2",
    "category": "buyback",
    "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
-   "role": "公開買取表がある店舗群。価格が確認できない店は「掲載なし」で、推測しません。",
-   "checked_label": "2026年12月8日確認"
+   "role": "ポケカ専門店。公式の買取価格表はシングル（カード単位）が中心で、未開封BOXの買取価格一覧は公式に無いため未取得。巡回対象として継続確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（BOX一覧なし）"
   },
   {
-   "name": "もえたく！・トレカマサイ・買取シンソク・買取当番・森森買取・ラントゥ買取・トレカラウンジ・買取エノキング",
+   "name": "遊々亭",
+   "category": "buyback",
+   "url": "https://yuyu-tei.jp/buy/poc/card/mmbp/10001",
+   "role": "商品ページごとに販売価格・買取価格を掲載（シングル中心。左記は買取商品ページの一例）。BOX買取の一覧表は無いため未取得。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（BOX一覧なし）"
+  },
+  {
+   "name": "カーナベル",
+   "category": "buyback",
+   "url": "https://www.ka-nabell.com/ec/buy/pokemon/single/5243ad19-b3c3-4f62-b9eb-0d22d8497092",
+   "role": "ポケカの未開封パック・BOX・セット商品は買取対象外（2026年12月9日確認）。シングル買取のみのため、BOX価格は対象外として記録する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "対象外（BOX買取なし）"
+  },
+  {
+   "name": "駿河屋",
+   "category": "buyback",
+   "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
+   "role": "あんしん買取は公式サイトの商品検索で見積金額を表示する方式で、BOX買取価格の一覧表は無いため未取得。個別商品の見積確認は可能。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（検索で個別確認）"
+  },
+  {
+   "name": "トレカキャンプ",
+   "category": "buyback",
+   "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
+   "role": "買取表は店舗のXアカウントへの画像投稿のみで公開されている。Xは参照元から除外する方針のため未取得として記録する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（X画像のみ・X除外）"
+  },
+  {
+   "name": "トレコロ",
+   "category": "buyback",
+   "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
+   "role": "トレカの地図の買取店ランキング等で参照。個別のBOX買取表は集約経由で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "フルコンプ",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "巡回対象。BOX買取価格のテキスト一覧は確認できておらず未取得。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（要確認）"
+  },
+  {
+   "name": "もえたく！",
    "category": "buyback",
    "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
-   "role": "宅配・店舗買取表の比較対象。宅配／店頭とシュリンク条件を分けて扱います。",
-   "checked_label": "2026年12月8日確認"
+   "role": "RAKUSETSU LABの店舗別買取比較（11店舗×72商品）で買取価格を確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
   },
   {
-   "name": "トレトク・ホビーコレクト・ドリームジャパン買取・ウリウリトレカ・Bee本舗・王の洞窟",
+   "name": "トレカマサイ",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取シンソク",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する（新弾BOXで最高買取になることが多い）。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取当番",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "森森買取",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "ラントゥ買取",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレカラウンジ",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LAB／買取Xの店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取エノキング",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレトク",
    "category": "buyback",
    "url": "https://kaitori-arrows.jp/column/pokemon/",
-   "role": "未開封BOX買取の追加比較対象。公開価格が確認できた場合だけ採用します。",
-   "checked_label": "2026年12月8日確認"
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
   },
   {
-   "name": "買取ルデヤ・買取EXPO・買取一丁目・海峡通信・買取オク・買取コレクト・トレカショップKURO・Blue Rocket・トレカマフィア",
+   "name": "ホビーコレクト",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "ドリームジャパン買取",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "ウリウリトレカ",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "Bee本舗",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "王の洞窟",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取ルデヤ",
    "category": "buyback",
    "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
-   "role": "集約サイトで確認できる追加店舗。集約元の出典と時点を明記します。",
-   "checked_label": "2026年12月8日確認"
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取EXPO",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取一丁目",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "海峡通信",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取オク",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取コレクト",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレカショップKURO",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "Blue Rocket",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレカマフィア",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LAB／買取Xの店舗別買取価格で確認する（新弾BOXの最高買取が多い）。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取コレクターズ",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取未来",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
   },
   {
    "name": "ポケざんまい",
@@ -6334,6 +6997,280 @@
    "url": "https://www.yodobashi.com/product/100000001003234339/",
    "role": "公式で確認できない旧商品の定価表示を補助照合します。販売価格と定価を混同しません。",
    "checked_label": "2026年12月8日確認"
+  }
+ ],
+ "shop_registry": [
+  {
+   "name": "カードラッシュ",
+   "category": "buyback",
+   "url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
+   "role": "未開封BOX・パックの買取価格一覧をテキストで公開。今回、未取得だったBOX11件・限定セット5件と、買取チェッカー13商品の買取価格を追加した。",
+   "checked_label": "2026年12月9日確認",
+   "status": "取得済み"
+  },
+  {
+   "name": "magi",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "公式はアプリ内フリマ価格。買取価格は買取X（集約）が店舗別に毎日収集しており、その値で確認する（例：覚醒の勇者BOXの最高買取205,000円はmagi、2026年12月8日更新分）。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "晴れる屋2",
+   "category": "buyback",
+   "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
+   "role": "ポケカ専門店。公式の買取価格表はシングル（カード単位）が中心で、未開封BOXの買取価格一覧は公式に無いため未取得。巡回対象として継続確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（BOX一覧なし）"
+  },
+  {
+   "name": "遊々亭",
+   "category": "buyback",
+   "url": "https://yuyu-tei.jp/buy/buy/",
+   "role": "商品ページごとに販売価格・買取価格を掲載（シングル中心）。BOX買取の一覧表は無いため未取得。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（BOX一覧なし）"
+  },
+  {
+   "name": "カーナベル",
+   "category": "buyback",
+   "url": "https://www.ka-nabell.com/ec/buy/pokemon/single/5243ad19-b3c3-4f62-b9eb-0d22d8497092",
+   "role": "ポケカの未開封パック・BOX・セット商品は買取対象外（2026年12月9日確認）。シングル買取のみのため、BOX価格は対象外として記録する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "対象外（BOX買取なし）"
+  },
+  {
+   "name": "駿河屋",
+   "category": "buyback",
+   "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
+   "role": "あんしん買取は公式サイトの商品検索で見積金額を表示する方式で、BOX買取価格の一覧表は無いため未取得。個別商品の見積確認は可能。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（検索で個別確認）"
+  },
+  {
+   "name": "トレカキャンプ",
+   "category": "buyback",
+   "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
+   "role": "買取表は店舗のXアカウントへの画像投稿のみで公開されている。Xは参照元から除外する方針のため未取得として記録する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（X画像のみ・X除外）"
+  },
+  {
+   "name": "トレコロ",
+   "category": "buyback",
+   "url": "https://torecamap.co.jp/column/trading-card-kaitori-ranking/",
+   "role": "トレカの地図の買取店ランキング等で参照。個別のBOX買取表は集約経由で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "フルコンプ",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "巡回対象。BOX買取価格のテキスト一覧は確認できておらず未取得。",
+   "checked_label": "2026年12月9日確認",
+   "status": "未取得（要確認）"
+  },
+  {
+   "name": "もえたく！",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較（11店舗×72商品）で買取価格を確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレカマサイ",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取シンソク",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する（新弾BOXで最高買取になることが多い）。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取当番",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "森森買取",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "ラントゥ買取",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレカラウンジ",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LAB／買取Xの店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取エノキング",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレトク",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "ホビーコレクト",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "ドリームジャパン買取",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "ウリウリトレカ",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "Bee本舗",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "王の洞窟",
+   "category": "buyback",
+   "url": "https://kaitori-arrows.jp/column/pokemon/",
+   "role": "買取アローズの買取店まとめ経由で参照する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取ルデヤ",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取EXPO",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取一丁目",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "海峡通信",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取オク",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取コレクト",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレカショップKURO",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "Blue Rocket",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LABの店舗別買取比較で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "トレカマフィア",
+   "category": "buyback",
+   "url": "https://rakusetsu.com/pokemon-box-price/multishop/",
+   "role": "RAKUSETSU LAB／買取Xの店舗別買取価格で確認する（新弾BOXの最高買取が多い）。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取コレクターズ",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
+  },
+  {
+   "name": "買取未来",
+   "category": "buyback",
+   "url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
+   "role": "買取X（集約）の店舗別買取価格で確認する。",
+   "checked_label": "2026年12月9日確認",
+   "status": "集約経由で確認"
   }
  ]
 }
