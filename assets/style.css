@@ -6,6 +6,17 @@
    - テーブルは .table-wrap の中でだけ横スクロールさせる
    - 長いURL・出典テキストは anywhere で折り返す */
 *,*::before,*::after{box-sizing:border-box}
+/* ===== 色ルール（全ページ統一・CSS変数で管理） =====
+   価格＝金（--gold）／上昇＝赤（--up）／下落＝青（--down）／買取＝緑（--buy）
+   意味を持たない装飾色は使わず、この4色＋中立色だけで統一する */
+:root{
+  --gold:#ffd75e; --gold-deep:#d4af37;
+  --up:#ff8a8a; --up-bg:#571622;
+  --down:#8ecbff; --down-bg:#12283f;
+  --buy:#7fe0b0; --buy-bg:#10382a;
+  --bg:#0b0f14; --surface:#161d27; --surface2:#10161e; --border:#2a3442;
+  --text:#f2f2f2; --muted:#b8c0cc; --fine:#7d8698;
+}
 html{width:100%;max-width:100%;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;margin:0;padding:0;width:100%;max-width:100%;overflow-x:hidden;background:#0b0f14;color:#f2f2f2;line-height:1.6}
 img,svg,video{max-width:100%;height:auto}
@@ -15,7 +26,7 @@ header.site-head .wrap,main .wrap,footer .wrap{padding-top:16px;padding-bottom:1
 h1{font-size:1.6rem;margin:.4em 0}
 h2{border-bottom:2px solid #d4af37;padding-bottom:6px}
 .card{background:#161d27;border:1px solid #2a3442;border-radius:12px;padding:14px;margin:10px 0;width:100%}
-.price{font-size:1.5rem;font-weight:800;color:#ffd75e;overflow-wrap:anywhere}
+.price{font-size:1.5rem;font-weight:800;color:var(--gold);overflow-wrap:anywhere}
 .small{font-size:.85rem;color:#b8c0cc;overflow-wrap:anywhere}
 .tab{margin:24px 0}
 /* スクロールロック（sticky）メニュー */
@@ -38,7 +49,7 @@ footer nav a{margin-right:14px}
 .controls{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .controls input,.controls select{background:#10161e;color:#f2f2f2;border:1px solid #3a4656;border-radius:8px;padding:8px 10px;font-size:1rem;flex:1 1 180px;min-width:0;width:100%}
 .controls .btn-sub{flex:0 0 auto}
-.diff-up{color:#ff8a8a}.diff-down{color:#8ecbff}
+.diff-up{color:var(--up)}.diff-down{color:var(--down)}
 .table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
 table{width:100%;border-collapse:collapse;font-size:.92rem}
 th,td{border-bottom:1px solid #2a3442;padding:6px 8px;text-align:left;vertical-align:top;overflow-wrap:anywhere}
@@ -74,7 +85,7 @@ details{margin-top:8px} summary{cursor:pointer;color:#8ecbff}
 .diff-flat{background:#232f3f;color:#98a2b3}
 .buyback-box{background:#101825;border:1px solid #2a3442;border-radius:10px;padding:8px 12px;margin:8px 0}
 .buyback-box .k{font-size:.85rem;font-weight:700;color:#98a2b3;letter-spacing:.08em}
-.buyback-price{font-size:1.5rem;font-weight:800;color:#7fe0b0}
+.buyback-price{font-size:1.5rem;font-weight:800;color:var(--buy)}
 .gap{display:inline-block;font-size:.9rem;font-weight:700;color:#c8d2e0;margin-left:6px}
 .gap-plus{color:#7fe0b0}
 /* ヒーロー／信頼バナー */
@@ -93,7 +104,7 @@ details{margin-top:8px} summary{cursor:pointer;color:#8ecbff}
 .sell-cell{background:#101825;border:1px solid #2a3442;border-radius:10px;padding:10px;text-align:center}
 .sell-cell .k{display:block;font-size:.8rem;font-weight:700;color:#98a2b3;letter-spacing:.08em}
 .sell-cell .v{display:block;font-size:1.35rem;font-weight:800;margin-top:2px}
-.sell-cell .v-gold{color:#ffd75e;font-size:1.6rem}
+.sell-cell .v-gold{color:var(--buy);font-size:1.6rem}
 @media (max-width:480px){.sell-cell .v{font-size:1.1rem}.sell-cell .v-gold{font-size:1.3rem}}
 .sell-points{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
 .sell-badge{display:inline-block;background:#d4af37;color:#111;font-weight:800;font-size:1rem;padding:4px 12px;border-radius:999px}
@@ -106,3 +117,49 @@ details{margin-top:8px} summary{cursor:pointer;color:#8ecbff}
 .sns-links a{display:inline-block;padding:9px 16px;border-radius:999px;background:#161d27;border:1px solid #d4af37;color:#ffd75e;font-weight:700;text-decoration:none}
 .recent-toggle{display:flex;align-items:center;gap:8px;background:#10161e;border:1px solid #3a4656;border-radius:8px;padding:8px 12px;font-size:.95rem;flex:1 1 220px;cursor:pointer}
 .recent-toggle input{width:20px;height:20px;accent-color:#d4af37}
+
+/* ===== デザイン改善 第2弾（2026-12-09）: 余白・カード差別化・段階ピッカー・表表示 ===== */
+/* 余白と行間：細かい文字が多い分、間隔を広げて読みやすく */
+body{line-height:1.75}
+.wrap{padding-top:20px;padding-bottom:20px}
+h1{margin:.5em 0 .6em}
+h2{margin:1.6em 0 .7em;padding-bottom:8px}
+.tab{margin:40px 0}
+.card{padding:18px;margin:16px 0}
+.page-cards{gap:14px}
+.stat{padding:10px 14px}
+.ad-slot{margin:22px 0}
+.footer-aff,.footer-sns{margin-top:36px;padding-top:16px}
+/* 「今見るべきもの」だけ差をつけるカード */
+.card-hot{border:2px solid var(--up);background:#1d1620;box-shadow:0 0 0 1px var(--up-bg)}
+.card-deadline{border:2px solid var(--up)}
+.badge-hot{background:var(--up);color:#20060a}
+.badge-rise{background:var(--up-bg);color:var(--up)}
+/* 表形式の数値色（価格=金・上昇=赤・下落=青・買取=緑） */
+.num-gold{color:var(--gold);font-weight:800;white-space:nowrap}
+.num-buy{color:var(--buy);font-weight:800;white-space:nowrap}
+.num-up{color:var(--up);font-weight:700;white-space:nowrap}
+.num-down{color:var(--down);font-weight:700;white-space:nowrap}
+.num-unknown{color:var(--fine)}
+/* BOX段階ピッカー（シリーズ→発売年→BOX名） */
+.picker{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px;margin:16px 0}
+.picker-step{margin:0 0 14px}
+.picker-step:last-child{margin-bottom:0}
+.picker-step label{display:block;font-weight:800;font-size:.95rem;margin-bottom:6px}
+.picker-step label .step-no{display:inline-block;background:var(--gold-deep);color:#111;border-radius:999px;padding:0 9px;margin-right:8px;font-size:.85rem}
+.picker-step select{width:100%;background:var(--surface2);color:var(--text);border:1px solid #3a4656;border-radius:8px;padding:12px 10px;font-size:1.05rem}
+.picker-step select:disabled{opacity:.45}
+.picker-hint{color:var(--muted);font-size:.92rem;margin:6px 0 0}
+.result-count{font-weight:800;color:var(--gold);margin:14px 0 4px}
+/* 表示切替（カード／表） */
+.view-toggle{display:flex;gap:8px;margin:12px 0}
+.view-toggle button{flex:1;padding:10px;border-radius:8px;background:var(--surface2);color:var(--text);border:1px solid #3a4656;font-size:1rem;cursor:pointer}
+.view-toggle button[aria-pressed="true"]{background:var(--gold-deep);color:#111;font-weight:800;border-color:var(--gold-deep)}
+/* 1行表形式 */
+.price-table{font-size:.95rem}
+.price-table th{color:var(--muted);font-size:.82rem;letter-spacing:.05em}
+.price-table td{padding:9px 8px}
+.price-table .t-name{font-weight:700;min-width:9em}
+.price-table .t-date{white-space:nowrap;color:var(--muted)}
+/* ヒーローの代替フェイス（画像が無いときにSVGを表示） */
+.hero-face{width:96px;height:96px;flex-shrink:0;display:none}

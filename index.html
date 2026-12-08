@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ポケカBOX相場・予約アラート</title>
 <meta name="description" content="ポケモンカードのBOXと限定セットの相場、定価との比較、買取比較、抽選・再販の締切をまとめたページです。出典と確認時点を表示します。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2238%22%20rx%3D%226%22%20fill%3D%22%23d4af37%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2212%22%20rx%3D%226%22%20fill%3D%22%23b8912a%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%2238%22%20fill%3D%22%23f5d76e%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2245%22%20r%3D%225%22%20fill%3D%22%237a5b12%22%2F%3E%3C%2Fsvg%3E">
+<meta property="og:title" content="ポケカBOX相場・予約アラート">
+<meta property="og:description" content="ポケモンカードのBOXと限定セットの相場、定価との比較、買取比較、抽選・再販の締切をまとめたページです。出典と確認時点を表示します。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pokeka-alert-app.pages.dev/">
+<meta property="og:site_name" content="ポケカBOX相場・予約アラート">
+<meta property="og:image" content="https://pokeka-alert-app.pages.dev/assets/hakomaru.webp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@pokeka_alert">
+<meta name="twitter:title" content="ポケカBOX相場・予約アラート">
+<meta name="twitter:description" content="ポケモンカードのBOXと限定セットの相場、定価との比較、買取比較、抽選・再販の締切をまとめたページです。出典と確認時点を表示します。">
 <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
@@ -12,7 +23,7 @@
 <header class="site-head"><div class="wrap">
 <h1>ポケカBOX相場・予約アラート</h1>
 <p>定価と相場、買取比較、抽選・再販の締切を、3秒で今日やることが分かる画面に。</p>
-<div class="hero"><img class="hero-img" src="./assets/hakomaru.webp" alt="ポケカBOX相場アラートのマスコット「はこまる」と金色のBOX" onerror="this.remove()"><div class="hero-text"><p class="trust-line">毎日更新中 ― すべての価格に、出典と確認時点がついています</p><p class="small" id="asof">最終更新：読み込み中…</p></div></div>
+<div class="hero"><svg class="hero-face" id="hero-face" viewBox="0 0 120 120" role="img" aria-label="ポケカBOX相場アラートのマスコット「はこまる」"><circle cx="60" cy="58" r="40" fill="#8a5a33"/><circle cx="34" cy="42" r="10" fill="#8a5a33"/><circle cx="86" cy="42" r="10" fill="#8a5a33"/><ellipse cx="60" cy="66" rx="22" ry="17" fill="#f3e2c7"/><circle cx="48" cy="56" r="4.5" fill="#221a12"/><circle cx="72" cy="56" r="4.5" fill="#221a12"/><circle cx="60" cy="65" r="3" fill="#221a12"/><path d="M52 73 Q60 79 68 73" stroke="#221a12" stroke-width="2.5" fill="none" stroke-linecap="round"/><g fill="none" stroke="#d4af37" stroke-width="3.5"><circle cx="47" cy="55" r="12"/><circle cx="73" cy="55" r="12"/><path d="M59 55 h2 M35 52 l-8 -3 M85 52 l8 -3"/></g><path d="M28 92 Q60 108 92 92 L92 104 Q60 118 28 104 Z" fill="#2f6fb2"/><rect x="52" y="94" width="16" height="12" rx="3" fill="#d4af37"/></svg><img class="hero-img" src="./assets/hakomaru.webp" alt="ポケカBOX相場アラートのマスコット「はこまる」と金色のBOX" onerror="this.remove();var f=document.getElementById('hero-face');if(f)f.style.display='block';"><div class="hero-text"><p class="trust-line">毎日更新中 ― すべての価格に、出典と確認時点がついています</p><p class="small" id="asof">最終更新：読み込み中…</p></div></div>
 <div class="stats" id="stats"></div>
 <p class="small">掲載している価格は参考値です。購入や売却の判断は、必ず各販売店・買取店の公式ページで最新の価格と条件をご確認ください。</p>
 </div></header>
@@ -30,7 +41,7 @@
 </section>
 <section class="tab"><h2>各ページのご案内</h2>
 <div class="page-cards">
-<a class="page-card" href="./box.html"><strong>BOX相場（発売順）</strong><span>歴代BOXを発売順に表示。相場・定価比・前回比と店舗別価格</span></a>
+<a class="page-card" href="./box.html"><strong>BOX相場（シリーズから選ぶ）</strong><span>シリーズ・発売年・BOX名を選ぶと該当BOXだけ表示。相場・定価比・前回比と店舗別価格</span></a>
 <a class="page-card" href="./limited.html"><strong>限定セット（発売日順）</strong><span>限定セットだけを発売日順に表示。相場・定価比・前回比</span></a>
 <a class="page-card" href="./checker.html"><strong>売り時チェッカー</strong><span>定価・相場・最高買取を並べて「今売るといくらか」が分かる</span></a>
 <a class="page-card" href="./events.html"><strong>抽選・新弾予定</strong><span>抽選・再販は締切が近い順に表示。新弾発売予定表つき</span></a>

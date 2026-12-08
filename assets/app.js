@@ -49,7 +49,8 @@ function buybackBlock(b){
   return '<div class="buyback-box"><span class="k">最高買取</span> <span class="buyback-price">'+yen(b.buyback_price)+'</span>'+gap+src+'</div>';
 }
 function card(b){
-  return '<div class="card"><div class="card-head"><strong class="card-name">'+esc(b.name)+'</strong>'+ratioBadge(b)+'</div>'
+  const hot = b.prev_diff!=null && b.prev_diff>0;
+  return '<div class="card'+(hot?' card-hot':'')+'"><div class="card-head"><strong class="card-name">'+esc(b.name)+'</strong>'+(hot?' <span class="badge badge-hot">値上がり中</span>':'')+ratioBadge(b)+'</div>'
     + '<div class="price-row"><span class="price-label">相場</span><span class="price">'+yen(b.market_price)+'</span>'+diffSpan(b)+'</div>'
     + listPriceLine(b)
     + buybackBlock(b)
@@ -78,7 +79,7 @@ function sortItems(items){
 function fillProductPulldown(){
   const qEl=el('q');
   if(!qEl || qEl.dataset.filled) return;
-  const items = el('boxes') ? DATA.boxes : (el('limited') ? DATA.limited_sets : null);
+  const items = el('limited') ? DATA.limited_sets : null;
   if(!items) return;
   const sorted=[...items].sort((a,b)=>{ const ra=a.release_date||'9999', rb=b.release_date||'9999'; return ra<rb?-1:ra>rb?1:0; });
   const cur=qEl.value;
@@ -88,7 +89,6 @@ function fillProductPulldown(){
 }
 function renderPrices(){
   fillProductPulldown();
-  if(el('boxes')) el('boxes').innerHTML = sortItems(DATA.boxes).map(card).join('') || '<p class="small">該当する商品がありません。</p>';
   if(el('limited')) el('limited').innerHTML = sortItems(DATA.limited_sets).map(card).join('') || '<p class="small">該当する商品がありません。</p>';
   if(el('top-boxes')){
     const top=[...DATA.boxes].sort((a,b)=>(b.market_price||0)-(a.market_price||0)).slice(0,3);
@@ -99,6 +99,99 @@ function renderPrices(){
     el('top-risers').innerHTML = risers.length ? risers.map(b=>'<div class="card riser-row"><div class="riser-main"><strong class="card-name">'+esc(b.name)+'</strong><div class="price-row"><span class="price-label">相場</span><span class="price">'+yen(b.market_price)+'</span>'+diffSpan(b)+'</div></div><a class="btn-sub" href="./box.html">BOX相場で見る</a></div>').join('') : '<p class="small">前回比プラスのBOXは現在ありません。</p>';
   }
 }
+
+/* ===== BOXページ：段階ピッカー（シリーズ → 発売年 → BOX名） =====
+   最初は選択UIだけを表示し、選ぶたびに該当BOXだけを出す。フリーワードは使わない。 */
+const SERIES_LABELS={
+  'MEGA':'MEGAシリーズ','SV':'スカーレット＆バイオレット（SV）','S':'ソード＆シールド（S）',
+  'SM':'サン＆ムーン（SM）','XY':'XYシリーズ','BW':'ブラック＆ホワイト（BW）',
+  'DPt':'DPtシリーズ','DP':'ダイヤモンド＆パール（DP）','LEGEND':'LEGENDシリーズ',
+  'ADV':'ADVシリーズ','e':'eシリーズ','neo':'neoシリーズ','初代':'初代シリーズ',
+  'ポケモンカードゲーム':'ポケモンカードゲーム（PCG）'
+};
+let boxView='card';
+function seriesLabel(k){ return SERIES_LABELS[k]||k; }
+function boxFiltered(){
+  const ss=el('series-sel'), ys=el('year-sel'), bs=el('box-sel');
+  if(!ss || !ss.value) return null; /* 未選択 = まだ何も出さない */
+  let out=DATA.boxes.filter(b=>(b.series||'')===ss.value);
+  if(ys && ys.value) out=out.filter(b=>(b.release_date||'').slice(0,4)===ys.value);
+  if(bs && bs.value) out=out.filter(b=>b.name===bs.value);
+  const recentEl=el('recent-only');
+  if(recentEl && recentEl.checked) out=out.filter(b=>b.release_date && b.release_date>='2023-01-01');
+  /* 並び替えは sortItems のロジックを流用（#q は無いので名前絞り込みなし） */
+  const sortEl=el('sort'); const mode=sortEl?sortEl.value:'release-asc';
+  const rel=x=>x.release_date||null;
+  if(mode==='release-asc') out.sort((a,b)=>{ if(rel(a)&&rel(b)) return rel(a)<rel(b)?-1:rel(a)>rel(b)?1:0; if(rel(a)) return -1; if(rel(b)) return 1; return 0; });
+  if(mode==='release-desc') out.sort((a,b)=>{ if(rel(a)&&rel(b)) return rel(a)>rel(b)?-1:rel(a)<rel(b)?1:0; if(rel(a)) return -1; if(rel(b)) return 1; return 0; });
+  if(mode==='price-desc') out.sort((a,b)=>(b.market_price||b.buyback_price||0)-(a.market_price||a.buyback_price||0));
+  if(mode==='price-asc') out.sort((a,b)=>(a.market_price||a.buyback_price||0)-(b.market_price||b.buyback_price||0));
+  if(mode==='buyback-desc') out.sort((a,b)=>(b.buyback_price||0)-(a.buyback_price||0));
+  if(mode==='ratio-desc') out.sort((a,b)=>(b.ratio||0)-(a.ratio||0));
+  if(mode==='diff-desc') out.sort((a,b)=>(b.prev_diff==null?-Infinity:b.prev_diff)-(a.prev_diff==null?-Infinity:a.prev_diff));
+  if(mode==='name') out.sort((a,b)=>a.name.localeCompare(b.name,'ja'));
+  return out;
+}
+function boxTable(items){
+  const rows=items.map(b=>{
+    const diff = b.prev_diff==null ? '' : (b.prev_diff>0 ? ' <span class="num-up">▲+'+b.prev_diff.toLocaleString('ja-JP')+'</span>' : (b.prev_diff<0 ? ' <span class="num-down">▼'+b.prev_diff.toLocaleString('ja-JP')+'</span>' : ' <span class="num-unknown">±0</span>'));
+    return '<tr><td class="t-name">'+esc(b.name)+'</td>'
+      +'<td class="t-date">'+esc(b.release_date_label||b.release_date||'未確認')+'</td>'
+      +'<td>'+(b.list_price==null?'<span class="num-unknown">未確認</span>':'<span class="num-gold">'+yen(b.list_price)+'</span>')+'</td>'
+      +'<td>'+(b.market_price==null?'<span class="num-unknown">未確認</span>':'<span class="num-gold">'+yen(b.market_price)+'</span>'+diff)+'</td>'
+      +'<td>'+(b.buyback_price==null?'<span class="num-unknown">未確認</span>':'<span class="num-buy">'+yen(b.buyback_price)+'</span>')+'</td></tr>';
+  }).join('');
+  return '<div class="table-wrap"><table class="price-table"><tr><th>BOX名</th><th>発売日</th><th>定価</th><th>相場（前回比）</th><th>最高買取</th></tr>'+rows+'</table></div>'
+    +'<p class="fine">出典・確認時点などの詳細は「カード表示」で各商品ごとに確認できます。価格＝金、上昇＝赤、下落＝青、買取＝緑で統一しています。</p>';
+}
+function renderBoxResults(){
+  const box=el('boxes'); if(!box) return;
+  const items=boxFiltered();
+  if(items===null){ box.innerHTML='<p class="small">上でシリーズを選ぶと、ここにBOXが表示されます。</p>'; return; }
+  if(!items.length){ box.innerHTML='<p class="small">該当するBOXがありません。シリーズや発売年を選び直してください。</p>'; return; }
+  const head='<p class="result-count">'+items.length+'件のBOXを表示中</p>';
+  box.innerHTML = head + (boxView==='table' ? boxTable(items) : items.map(card).join(''));
+}
+function fillYearsAndNames(){
+  const ss=el('series-sel'), ys=el('year-sel'), bs=el('box-sel');
+  const inSeries=DATA.boxes.filter(b=>(b.series||'')===ss.value);
+  const years=[...new Set(inSeries.map(b=>(b.release_date||'').slice(0,4)).filter(y=>y))].sort();
+  ys.innerHTML='<option value="">すべての発売年</option>'+years.map(y=>'<option value="'+y+'">'+y+'年</option>').join('');
+  ys.disabled=false;
+  fillBoxNames(inSeries);
+}
+function fillBoxNames(inSeries){
+  const ys=el('year-sel'), bs=el('box-sel');
+  let pool=inSeries;
+  if(ys && ys.value) pool=pool.filter(b=>(b.release_date||'').slice(0,4)===ys.value);
+  const sorted=[...pool].sort((a,b)=>{ const ra=a.release_date||'9999', rb=b.release_date||'9999'; return ra<rb?-1:ra>rb?1:0; });
+  bs.innerHTML='<option value="">すべてのBOX（'+sorted.length+'件）</option>'+sorted.map(b=>'<option value="'+esc(b.name)+'">'+esc(b.name)+'</option>').join('');
+  bs.disabled=false;
+}
+function initBoxPicker(){
+  const ss=el('series-sel'); if(!ss) return;
+  /* シリーズは、そのシリーズの最新発売日が新しい順に並べる */
+  const keys=[...new Set(DATA.boxes.map(b=>b.series||'').filter(Boolean))];
+  keys.sort((a,b)=>{
+    const ma=Math.max(...DATA.boxes.filter(x=>(x.series||'')===a).map(x=>x.release_date||''));
+    const mb=Math.max(...DATA.boxes.filter(x=>(x.series||'')===b).map(x=>x.release_date||''));
+    return ma<mb?1:ma>mb?-1:0;
+  });
+  ss.innerHTML='<option value="">シリーズを選んでください</option>'+keys.map(k=>{
+    const n=DATA.boxes.filter(x=>(x.series||'')===k).length;
+    return '<option value="'+esc(k)+'">'+esc(seriesLabel(k))+'（'+n+'件）</option>';
+  }).join('');
+  ss.addEventListener('change',()=>{ fillYearsAndNames(); renderBoxResults(); });
+  el('year-sel').addEventListener('change',()=>{ fillBoxNames(DATA.boxes.filter(b=>(b.series||'')===ss.value)); renderBoxResults(); });
+  el('box-sel').addEventListener('change', renderBoxResults);
+  const vc=el('view-card'), vt=el('view-table');
+  if(vc&&vt){
+    vc.addEventListener('click',()=>{ boxView='card'; vc.setAttribute('aria-pressed','true'); vt.setAttribute('aria-pressed','false'); renderBoxResults(); });
+    vt.addEventListener('click',()=>{ boxView='table'; vt.setAttribute('aria-pressed','true'); vc.setAttribute('aria-pressed','false'); renderBoxResults(); });
+  }
+  renderBoxResults();
+}
+
 /* 売り時チェッカー：定価・相場・最高買取を並べ、定価比と相場との差額を見せる */
 function renderChecker(){
   if(!el('checker-list')) return;
@@ -153,7 +246,8 @@ function eventCard(e){
     if(diff<=24*3600*1000) badge=' <span class="badge badge-soon">締切間近</span>';
     else badge=' <span class="badge badge-open">受付中</span>';
   }
-  return '<div class="card"><strong class="card-name">'+esc(e.store)+'：'+esc(e.product)+'</strong>'+badge
+  const hotCls = (diff>=0 && diff<=24*3600*1000) ? ' card-hot card-deadline' : '';
+  return '<div class="card'+hotCls+'"><strong class="card-name">'+esc(e.store)+'：'+esc(e.product)+'</strong>'+badge
     +'<div class="deadline-line">締切：'+esc(e.deadline_label)+(remain?' <span class="remain-big">'+remain+'</span>':'')+'</div>'
     +(e.apply_label?'<div class="fine">受付期間：'+esc(e.apply_label)+'</div>':'')
     +(e.price_label?'<div>'+esc(e.price_label)+'</div>':'')
@@ -247,9 +341,9 @@ async function load(){
   if(el('asof')) el('asof').textContent = '最終更新：' + d.meta.updated_at_label + '／BOX ' + c.boxes + '件・限定セット ' + c.limited_sets + '件・抽選 ' + c.events + '件・店舗別価格 ' + c.store_prices + '件・定価確認 ' + c.list_price_confirmed + '/' + c.list_price_total + '件';
   if(el('stats')) el('stats').innerHTML =
     '<span class="stat">BOX <strong>'+c.boxes+'件</strong></span><span class="stat">限定セット <strong>'+c.limited_sets+'件</strong></span><span class="stat">抽選 <strong>'+c.events+'件</strong></span><span class="stat">売り時チェッカー <strong>'+c.buyback_checker_products+'商品</strong></span><span class="stat">買取参照 <strong>'+d.meta.buyback_reference_stores+'店舗</strong></span>';
-  renderPrices(); renderChecker(); renderEvents(); renderSchedule(); initAlert(); renderLinks();
+  renderPrices(); renderChecker(); renderEvents(); renderSchedule(); initAlert(); renderLinks(); initBoxPicker();
   if(el('q')) el('q').addEventListener('change', renderPrices);
-  if(el('sort')) el('sort').addEventListener('change', renderPrices);
-  if(el('recent-only')) el('recent-only').addEventListener('change', renderPrices);
+  if(el('sort')) el('sort').addEventListener('change', ()=>{ renderPrices(); renderBoxResults(); });
+  if(el('recent-only')) el('recent-only').addEventListener('change', ()=>{ renderPrices(); renderBoxResults(); });
 }
 load();
