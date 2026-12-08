@@ -8,11 +8,13 @@
 <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./box.html" aria-current="page">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">買取チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./alert.html">アラート登録</a><a href="./links.html">おすすめ</a></div></nav>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html" aria-current="page">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">買取チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a></div></nav>
 <main><div class="wrap">
-<section class="tab"><h2>BOX相場（BOXだけ）</h2><div class="controls">
-<input type="search" id="q" placeholder="商品名で検索" aria-label="商品名で検索">
+<section class="tab"><h2>BOX相場（BOXだけ・発売順）</h2><p class="small">歴代の拡張パック全189商品（1996年10月〜2026年11月）を、発売順（古い順）に並べています。商品はプルダウンから選んで絞り込めます。並び替えで発売順（新しい順）や相場順にも変えられます。相場・定価・買取価格のデータがあるのは直近の商品で、それ以外は「未確認」と明記しています。各商品には買取価格（最高買取・出典と確認時点付き、または未確認）を必ず表示しています。最新の拡張パックはハドウシーカー（2026年11月27日発売、定価6,000円＝ポケモンセンターオンラインで確認）です。</p><div class="controls">
+<select id="q" aria-label="商品を選ぶ"><option value="">すべての商品</option></select>
 <select id="sort" aria-label="並び替え">
+<option value="release-asc" selected>発売順（古い順）</option>
+<option value="release-desc">発売順（新しい順）</option>
 <option value="price-desc">相場が高い順</option>
 <option value="price-asc">相場が安い順</option>
 <option value="ratio-desc">定価比が高い順</option>
@@ -22,6 +24,7 @@
 </div><div id="boxes"></div></section>
 </div></main>
 <footer><div class="wrap">
+<section class="footer-aff"><h2>おすすめリンク</h2><p class="small">※PRを含みます。このおすすめリンクはアフィリエイト広告です。リンク先で購入された場合、当サイトに報酬が入ることがあります。価格は掲載時点のもので、変動します。</p><div id="footer-links"></div></section>
 <nav>
 <a href="./privacy.html">プライバシーポリシー</a>
 <a href="./disclaimer.html">免責事項</a>

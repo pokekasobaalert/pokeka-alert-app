@@ -46,6 +46,9 @@ details{margin-top:8px} summary{cursor:pointer;color:#8ecbff}
 .badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:.78rem;font-weight:700}
 .badge-leak{background:#3a2f10;color:#ffd75e}.badge-official{background:#10382a;color:#7fe0b0}.badge-none{background:#232f3f;color:#b8c0cc}
 .badge-new{background:#5a1420;color:#ffb3ba}.badge-soon{background:#5a3a10;color:#ffd75e}
+.badge-ended{background:#232f3f;color:#8a94a3}.badge-open{background:#10382a;color:#7fe0b0}
+.footer-aff{border-top:1px solid #2a3442;margin-top:24px;padding-top:8px}
+.footer-aff h2{font-size:1.15rem}
 .alert-row{display:flex;justify-content:space-between;gap:8px;align-items:center}
 .page-cards{display:grid;grid-template-columns:1fr;gap:10px;margin:16px 0}
 @media (min-width:640px){.page-cards{grid-template-columns:1fr 1fr}}

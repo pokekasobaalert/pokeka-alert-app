@@ -8,11 +8,13 @@
 <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
-<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./box.html">BOX相場</a><a href="./limited.html" aria-current="page">限定セット</a><a href="./checker.html">買取チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./alert.html">アラート登録</a><a href="./links.html">おすすめ</a></div></nav>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html" aria-current="page">限定セット</a><a href="./checker.html">買取チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a></div></nav>
 <main><div class="wrap">
-<section class="tab"><h2>限定セット（限定セットだけ）</h2><div class="controls">
-<input type="search" id="q" placeholder="商品名で検索" aria-label="商品名で検索">
+<section class="tab"><h2>限定セット（限定セットだけ・発売日順）</h2><p class="small">限定セットを発売日順（古い順）に並べています。商品はプルダウンから選んで絞り込めます。発売日が確認できなかった商品（コンゴウ団 スペシャルセット）は「発売日未確認」として最後に表示しています。各商品には買取価格（最高買取・出典と確認時点付き、または未確認）を必ず表示しています。</p><div class="controls">
+<select id="q" aria-label="商品を選ぶ"><option value="">すべての商品</option></select>
 <select id="sort" aria-label="並び替え">
+<option value="release-asc" selected>発売順（古い順）</option>
+<option value="release-desc">発売順（新しい順）</option>
 <option value="price-desc">相場が高い順</option>
 <option value="price-asc">相場が安い順</option>
 <option value="ratio-desc">定価比が高い順</option>
@@ -22,6 +24,7 @@
 </div><div id="limited"></div></section>
 </div></main>
 <footer><div class="wrap">
+<section class="footer-aff"><h2>おすすめリンク</h2><p class="small">※PRを含みます。このおすすめリンクはアフィリエイト広告です。リンク先で購入された場合、当サイトに報酬が入ることがあります。価格は掲載時点のもので、変動します。</p><div id="footer-links"></div></section>
 <nav>
 <a href="./privacy.html">プライバシーポリシー</a>
 <a href="./disclaimer.html">免責事項</a>
