@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ポケカBOX相場・予約アラート</title>
+<meta name="description" content="ポケモンカードのBOXと限定セットの相場、定価との比較、買取比較、抽選・再販の締切をまとめたページです。出典と確認時点を表示します。">
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;margin:0;background:#0b0f14;color:#f2f2f2;line-height:1.6}
+header,main,footer{max-width:960px;margin:0 auto;padding:16px}
+h1{font-size:1.6rem} h2{border-bottom:2px solid #d4af37;padding-bottom:6px}
+.card{background:#161d27;border:1px solid #2a3442;border-radius:12px;padding:14px;margin:10px 0}
+.price{font-size:1.5rem;font-weight:800;color:#ffd75e}
+.small{font-size:.85rem;color:#b8c0cc}
+a{color:#8ecbff}
+nav a{margin-right:12px}
+.tab{margin:24px 0}
+</style>
+</head>
+<body>
+<header>
+<h1>ポケカBOX相場・予約アラート</h1>
+<p>定価と相場、買取比較、抽選・再販の締切を、3秒で今日やることが分かる画面に。</p>
+<p class="small" id="asof">確認時点：読み込み中…</p>
+<nav><a href="#box">BOX相場</a><a href="#limited">限定セット</a><a href="#events">抽選</a><a href="#links">おすすめ</a><a href="#sources">出典</a></nav>
+</header>
+<main>
+<section id="box" class="tab"><h2>BOX相場（BOXだけ）</h2><div id="boxes"></div></section>
+<section id="limited" class="tab"><h2>限定セット（限定セットだけ）</h2><div id="limited"></div></section>
+<section id="events" class="tab"><h2>抽選・再販の締切</h2><div id="events"></div></section>
+<section id="links" class="tab"><h2>おすすめリンク</h2><p class="small">※PRを含みます。A8.netの広告リンクはXには掲載しません。</p><div id="links"></div></section>
+<section id="sources" class="tab"><h2>出典と注意</h2><ul id="sources"></ul><p class="small">価格は推測で埋めていません。未確認のものは「未確認」と表示します。定価はポケモンセンターオンラインで売られていた価格を基本としています。</p></section>
+</main>
+<footer><p class="small">ポケカBOX相場アラート（@pokeka_alert）／プライバシーポリシーとお問い合わせは公開時に追加してください。AdSenseの申込は公開後に行います。</p></footer>
+<script>
+async function load(){
+  const res = await fetch('./data/data.json');
+  const d = await res.json();
+  document.getElementById('asof').textContent = '確認時点：' + d.meta.as_of + '（公開前に最新値へ更新）';
+  const yen = n => n==null ? '未確認' : n.toLocaleString('ja-JP') + '円';
+  document.getElementById('boxes').innerHTML = d.boxes.map(b=>`<div class="card"><strong>${b.name}</strong><div class="price">${yen(b.market_price)}</div><div>定価：${yen(b.list_price)}</div><div class="small">出典：${b.source}／確認：${b.checked_at}${b.note?'／'+b.note:''}</div></div>`).join('');
+  document.getElementById('limited').innerHTML = d.limited_sets.map(b=>`<div class="card"><strong>${b.name}</strong><div class="price">${yen(b.market_price)}</div><div>定価：${yen(b.list_price)}</div><div class="small">出典：${b.source}／確認：${b.checked_at}${b.note?'／'+b.note:''}</div></div>`).join('');
+  document.getElementById('events').innerHTML = d.events.map(e=>`<div class="card"><strong>${e.name}</strong><div>締切：${e.deadline}</div><div>${e.prices||''}</div><div class="small">${e.note||''} 出典：${e.source}</div></div>`).join('');
+  document.getElementById('links').innerHTML = d.affiliate_links.map(l=>`<div class="card"><strong>${l.name}</strong><div>${l.price_text}／${l.shop}</div><div class="small">${l.note}</div></div>`).join('');
+  document.getElementById('sources').innerHTML = d.sources.map(s=>`<li>${s}</li>`).join('');
+}
+load();
+</script>
+</body>
+</html>
