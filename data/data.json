@@ -2,9 +2,9 @@
  "meta": {
   "app": "ポケカBOX相場・予約アラート（アラートアプリ公開版）",
   "as_of": "2026-12-09",
-  "updated_at_label": "2026年12月9日 朝の定期同期（相場：PRICE BASE 2026年12月09日現在／買取：買取X 2件更新）",
-  "last_refresh_at": "2026-12-09T00:07:19.001275+00:00",
-  "last_status": "相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」（2026年12月09日現在）で更新。変動はポケモン切手BOX 395,000円→300,000円のみで、他は据え置き。PRICE BASE一覧に載っていない14件（ウルトラサン・迅雷スパーク・フェアリーライズ・ダークオーダー・フルメタルウォール・オルタージェネシス・コレクションX／Y・ガイアボルケーノ・青い衝撃・赤い閃光・爆熱の闘士・ヘイルブリザード・ライデンナックル）は前回値を維持。買取は買取X（2026年12月9日更新）でインフェルノX 15,800円→16,000円、ホワイトフレア 22,000円→20,000円に更新。カードラッシュ買取価格一覧とトレカの地図（2026年12月7日更新分）は変更なし。禁断の光ポケモンセンター限定セットの相場は、おたちゅう買取値60,000円が相場欄に入っていた誤記を訂正し、PRICE BASE 200,000円に修正（カードラッシュ買取200,000円と一致）。抽選は12月8日締切の3件（TSUTAYA築館店・ときわ書房本八幡スクエア店・ゲームプラザ元気）を受付終了・結果待ちに更新。イオン抽選は本日12月9日23:59締切で受付中（対象はムニキスゼロ／ニンジャスピナー／ハドウシーカー）。",
+  "updated_at_label": "2026年12月9日 夜の定期同期（相場：PRICE BASE 2026年12月09日現在・夕方取得）",
+  "last_refresh_at": "2026-12-09T12:05:51.280084+00:00",
+  "last_status": "相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」（2026年12月09日現在・夕方取得）で更新。変動はMEGAドリームex 11500円→11200円、30th CELEBRATION BOX 18900円→19100円、シャイニートレジャーex 14500円→14000円、超電ブレイカー 28000円→26000円、TAG TEAM GX タッグオールスターズ 184400円→184000円。朝の同期で一覧に載っていないとされた14件も夕方の一覧で確認でき、値は朝の維持値と一致したためas_ofのみ2026年12月09日現在に更新。買取は買取X・トレカの地図・pokeca-box-hikaku.com・カードラッシュ買取価格一覧を巡回。トレカの地図は2026年12月9日更新で、シュリンクあり系列の検証が取れた49件を更新（他出典の商品は上書きせず、検証済み変更なし21件は確認時点のみ更新）。買取Xでメガシンフォニア ポケモンセンターセット 14,000円→14,500円に更新。カードラッシュ23件は一覧で確認し変更なし。pokeca-box-hikaku.comは日付付き価格履歴が取れず変動判定ができないため不採用。買取Xの超爆インパクト・スカイレジェンドは商品ページが見つからず未確認のため現行値を維持。抽選はイエローサブマリン各店を本日20時締切→受付終了・結果待ちに更新（当選発表は12月12日予定）。イオン・DMMマイカ・ガンギは本日23:59まで受付中。公式応募リンク（apply_url）を14件記録。",
   "counts": {
    "boxes": 189,
    "limited_sets": 25,
@@ -20,9 +20,9 @@
   },
   "buyback_reference_stores": 36,
   "note": "価格は推測で埋めていません。未確認のものは「未確認」と表示します。定価はポケモンセンターオンラインで売られていた価格を基本とし、確認できないものは出典付き希望小売価格として区別します。BOXと限定セットは混ぜず、別々に表示します。",
-  "sync_note": "非公開版の共有カタログ（client/src/catalog-data.ts）と抽選（server/src/actions.ts の VERIFIED_EVENTS）にも同じ更新を反映済み（2026年12月9日朝の定期同期）。",
+  "sync_note": "非公開版の共有カタログ（client/src/catalog-data.ts）と抽選（server/src/actions.ts の VERIFIED_EVENTS）にも同じ更新を反映済み（2026年12月9日夜の定期同期）。",
   "release_date_note": "発売日は2026年12月8日に発売日一覧（PRICE BASE「ポケモンカード歴代パック一覧」等）と公式ページで確認しました。BOX10件は全件確認済み、限定セットは25件中24件を確認済みで、コンゴウ団 スペシャルセットのみ発売日未確認のため「発売日未確認」と表示しています。ハドウシーカーの定価6,000円はポケモンセンターオンライン公式商品ページ（2026年12月8日確認）で確認しました。",
-  "catalog_note": "BOXはPRICE BASE「ポケモンカード歴代パック一覧」（公式商品情報ベース・全189商品）の発売順。買取価格は買取X（集約）の最高買取価格とトレカの地図の買取相場から付け、出典・確認時点を併記。定価は公式1パック価格×BOX入数の換算（トレカ日和 定価一覧経由）を含む。確認できない項目は「未確認」と明記し、推測では埋めていない。 2026年12月9日: 定価は公式1パック価格とBOX入りパック数から換算したもの（算出方法を各商品の出典欄に明記）をSM以前の旧シリーズまで拡大。相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」（2026年12月08日現在、PRICE BASE独自調査の取引相場目安）をSV・S・SM・XY・BWに適用。入りパック数が確認できない商品（eシリーズ・初代・コンセプトパック類・ロストリンク等）は推測で埋めず「未確認」のまま。 2026年12月9日朝：相場はPRICE BASE 2026年12月09日現在で更新（ポケモン切手BOX 395,000円→300,000円のみ変動、他は据え置き・未掲載14件は前回値を維持）。買取は買取XでインフェルノX 16,000円・ホワイトフレア 20,000円に更新、カードラッシュ・トレカの地図は変更なし。禁断の光限定セットの相場はおたちゅう買取値の誤記を修正しPRICE BASE 200,000円に訂正。",
+  "catalog_note": "BOXはPRICE BASE「ポケモンカード歴代パック一覧」（公式商品情報ベース・全189商品）の発売順。買取価格は買取X（集約）の最高買取価格とトレカの地図の買取相場から付け、出典・確認時点を併記。定価は公式1パック価格×BOX入数の換算（トレカ日和 定価一覧経由）を含む。確認できない項目は「未確認」と明記し、推測では埋めていない。 2026年12月9日: 定価は公式1パック価格とBOX入りパック数から換算したもの（算出方法を各商品の出典欄に明記）をSM以前の旧シリーズまで拡大。相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」（2026年12月08日現在、PRICE BASE独自調査の取引相場目安）をSV・S・SM・XY・BWに適用。入りパック数が確認できない商品（eシリーズ・初代・コンセプトパック類・ロストリンク等）は推測で埋めず「未確認」のまま。 2026年12月9日朝：相場はPRICE BASE 2026年12月09日現在で更新（ポケモン切手BOX 395,000円→300,000円のみ変動、他は据え置き・未掲載14件は前回値を維持）。買取は買取XでインフェルノX 16,000円・ホワイトフレア 20,000円に更新、カードラッシュ・トレカの地図は変更なし。禁断の光限定セットの相場はおたちゅう買取値の誤記を修正しPRICE BASE 200,000円に訂正。 2026年12月9日夜：相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」（2026年12月09日現在・夕方取得）で更新。変動はMEGAドリームex 11500円→11200円、30th CELEBRATION BOX 18900円→19100円、シャイニートレジャーex 14500円→14000円、超電ブレイカー 28000円→26000円、TAG TEAM GX タッグオールスターズ 184400円→184000円。朝の同期で一覧に載っていないとされた14件も夕方の一覧で確認でき、値は朝の維持値と一致したためas_ofのみ2026年12月09日現在に更新。買取は買取X・トレカの地図・pokeca-box-hikaku.com・カードラッシュ買取価格一覧を巡回。トレカの地図は2026年12月9日更新で、シュリンクあり系列の検証が取れた49件を更新（他出典の商品は上書きせず、検証済み変更なし21件は確認時点のみ更新）。買取Xでメガシンフォニア ポケモンセンターセット 14,000円→14,500円に更新。カードラッシュ23件は一覧で確認し変更なし。pokeca-box-hikaku.comは日付付き価格履歴が取れず変動判定ができないため不採用。買取Xの超爆インパクト・スカイレジェンドは商品ページが見つからず未確認のため現行値を維持。抽選はイエローサブマリン各店を本日20時締切→受付終了・結果待ちに更新（当選発表は12月12日予定）。イオン・DMMマイカ・ガンギは本日23:59まで受付中。公式応募リンク（apply_url）を14件記録。",
   "x_policy": "価格データの出典にX（Twitter）のアカウント投稿は使わない（2026年12月9日・ユーザー指示）。X投稿でしか買取表を出していない店舗（例：トレカキャンプ）は未取得として記録する。"
  },
  "boxes": [
@@ -117,10 +117,10 @@
     "source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/booster-packs/?srule=top-new-product",
     "checked_label": "2026年12月8日確認"
    },
-   "market_price": 11500,
-   "prev_price": 10500,
-   "prev_diff": 1000,
-   "ratio": 2.09,
+   "market_price": 11200,
+   "prev_price": 11500,
+   "prev_diff": -300,
+   "ratio": 2.04,
    "source": "price-base.com",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "as_of": "2026年12月9日現在・シュリンク付き未開封美品基準の相場目安",
@@ -156,10 +156,10 @@
    "release_date_label": "2026年1月23日発売",
    "series": "MEGA",
    "pack_type": "拡張パック",
-   "buyback_price": 6320,
+   "buyback_price": 6400,
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ニンジャスピナー",
@@ -186,7 +186,7 @@
    "buyback_price": 6100,
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "アビスアイ",
@@ -252,10 +252,10 @@
     "source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
     "checked_label": "2026年12月8日確認"
    },
-   "market_price": 18900,
-   "prev_price": 17700,
-   "prev_diff": 1200,
-   "ratio": 2.62,
+   "market_price": 19100,
+   "prev_price": 18900,
+   "prev_diff": 200,
+   "ratio": 2.65,
    "source": "price-base.com",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "as_of": "2026年12月9日現在・シュリンク付き未開封美品基準の相場目安",
@@ -292,10 +292,10 @@
    "release_date_label": "2026年11月27日発売",
    "series": "MEGA",
    "pack_type": "拡張パック",
-   "buyback_price": 6400,
+   "buyback_price": 6460,
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "スカーレットex",
@@ -306,7 +306,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 13000,
-   "buyback_price": 11775,
+   "buyback_price": 11925,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 2.41,
@@ -317,7 +317,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -330,7 +330,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 8500,
-   "buyback_price": 7533,
+   "buyback_price": 7850,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.57,
@@ -341,7 +341,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -354,7 +354,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 16500,
-   "buyback_price": 15250,
+   "buyback_price": 15125,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.06,
@@ -365,7 +365,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -378,7 +378,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 9500,
-   "buyback_price": 8675,
+   "buyback_price": 8775,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.76,
@@ -389,7 +389,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -402,7 +402,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 9000,
-   "buyback_price": 8100,
+   "buyback_price": 8250,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.67,
@@ -413,7 +413,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -448,7 +448,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 17500,
-   "buyback_price": 14120,
+   "buyback_price": 13660,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.24,
@@ -459,7 +459,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -472,7 +472,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 13000,
-   "buyback_price": 11750,
+   "buyback_price": 11775,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 2.41,
@@ -483,7 +483,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -496,7 +496,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 8900,
-   "buyback_price": 8125,
+   "buyback_price": 8175,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.65,
@@ -507,7 +507,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -520,7 +520,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 8850,
-   "buyback_price": 7775,
+   "buyback_price": 7925,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.64,
@@ -531,7 +531,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -543,11 +543,11 @@
    "release_date_label": "2023年12月1日発売",
    "list_price": 5500,
    "list_price_source": "ポケモンカード公式のハイクラスパック1パック550円（税込）×10パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
-   "market_price": 14500,
-   "buyback_price": 12840,
-   "prev_price": null,
-   "prev_diff": null,
-   "ratio": 2.64,
+   "market_price": 14000,
+   "buyback_price": 12720,
+   "prev_price": 14500,
+   "prev_diff": -500,
+   "ratio": 2.55,
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
@@ -555,7 +555,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -568,7 +568,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 10500,
-   "buyback_price": 9560,
+   "buyback_price": 9460,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.94,
@@ -579,7 +579,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -592,7 +592,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 9500,
-   "buyback_price": 8740,
+   "buyback_price": 8600,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.76,
@@ -603,7 +603,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -616,7 +616,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 11500,
-   "buyback_price": 9400,
+   "buyback_price": 9460,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 2.13,
@@ -627,7 +627,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -640,7 +640,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 10500,
-   "buyback_price": 9520,
+   "buyback_price": 9660,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.94,
@@ -651,7 +651,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -664,7 +664,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 10000,
-   "buyback_price": 9160,
+   "buyback_price": 9000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.85,
@@ -675,7 +675,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -688,7 +688,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 10000,
-   "buyback_price": 9450,
+   "buyback_price": 9350,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.85,
@@ -699,7 +699,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -712,7 +712,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 14500,
-   "buyback_price": 13900,
+   "buyback_price": 13600,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 2.69,
@@ -723,7 +723,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -735,11 +735,11 @@
    "release_date_label": "2024年10月18日発売",
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
-   "market_price": 28000,
+   "market_price": 26000,
    "buyback_price": 23500,
-   "prev_price": null,
-   "prev_diff": null,
-   "ratio": 5.19,
+   "prev_price": 28000,
+   "prev_diff": -2000,
+   "ratio": 4.81,
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
@@ -760,7 +760,7 @@
    "list_price": 5500,
    "list_price_source": "ポケモンカード公式のハイクラスパック1パック550円（税込）×10パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 15500,
-   "buyback_price": 13880,
+   "buyback_price": 13780,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 2.82,
@@ -771,7 +771,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -784,7 +784,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 8500,
-   "buyback_price": 7700,
+   "buyback_price": 7625,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 1.57,
@@ -795,7 +795,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -808,7 +808,7 @@
    "list_price": 5400,
    "list_price_source": "ポケモンカード公式の拡張パック1パック180円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 16000,
-   "buyback_price": 14820,
+   "buyback_price": 14600,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 2.96,
@@ -819,7 +819,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -926,7 +926,7 @@
    "list_price": 5800,
    "list_price_source": "ポケモンカード公式の拡張パックデラックス1パック1,450円（税込）×4パックで換算（公式SV11ページ確認、2026年12月9日確認）",
    "market_price": 21000,
-   "buyback_price": 18167,
+   "buyback_price": 17667,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.62,
@@ -937,7 +937,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ソード",
@@ -959,7 +959,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -972,7 +972,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 60000,
-   "buyback_price": 46000,
+   "buyback_price": 46333,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 12.12,
@@ -983,7 +983,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1031,7 +1031,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1044,7 +1044,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 44000,
-   "buyback_price": 35000,
+   "buyback_price": 35500,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 8.89,
@@ -1055,7 +1055,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1079,7 +1079,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1092,7 +1092,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 33000,
-   "buyback_price": 28000,
+   "buyback_price": 28667,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 6.67,
@@ -1103,7 +1103,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1140,7 +1140,7 @@
    "list_price": 5500,
    "list_price_source": "ポケモンカード公式のハイクラスパック1パック550円（税込）×10パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 19000,
-   "buyback_price": 23833,
+   "buyback_price": 23333,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.45,
@@ -1151,7 +1151,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1175,7 +1175,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1188,7 +1188,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 45000,
-   "buyback_price": 37000,
+   "buyback_price": 36667,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 9.09,
@@ -1199,7 +1199,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1212,7 +1212,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 41000,
-   "buyback_price": 30167,
+   "buyback_price": 29833,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 8.28,
@@ -1223,7 +1223,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1236,7 +1236,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 20000,
-   "buyback_price": 17167,
+   "buyback_price": 17000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 4.04,
@@ -1247,7 +1247,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1260,7 +1260,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 22000,
-   "buyback_price": 26667,
+   "buyback_price": 27000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 4.44,
@@ -1271,7 +1271,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1319,7 +1319,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1332,7 +1332,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 210000,
-   "buyback_price": 205000,
+   "buyback_price": 203333,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 42.42,
@@ -1343,7 +1343,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1356,7 +1356,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 55000,
-   "buyback_price": 50000,
+   "buyback_price": 49000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 11.11,
@@ -1367,7 +1367,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1404,7 +1404,7 @@
    "list_price": 5500,
    "list_price_source": "ポケモンカード公式のハイクラスパック1パック550円（税込）×10パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 28000,
-   "buyback_price": 27000,
+   "buyback_price": 26667,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 5.09,
@@ -1415,7 +1415,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1428,7 +1428,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 19000,
-   "buyback_price": 18833,
+   "buyback_price": 19333,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.84,
@@ -1439,7 +1439,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1452,7 +1452,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 12000,
-   "buyback_price": 11250,
+   "buyback_price": 11375,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 2.42,
@@ -1463,7 +1463,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1476,7 +1476,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 19000,
-   "buyback_price": 16025,
+   "buyback_price": 16050,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.84,
@@ -1487,7 +1487,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1500,7 +1500,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 16000,
-   "buyback_price": 13000,
+   "buyback_price": 12875,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.23,
@@ -1511,7 +1511,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1524,7 +1524,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 20000,
-   "buyback_price": 17600,
+   "buyback_price": 17733,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 4.04,
@@ -1535,7 +1535,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1559,7 +1559,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ロストアビス",
@@ -1605,7 +1605,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1618,7 +1618,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の拡張パック1パック165円（税込）×30パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 18000,
-   "buyback_price": 18000,
+   "buyback_price": 17500,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 3.64,
@@ -1629,7 +1629,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1642,7 +1642,7 @@
    "list_price": 5500,
    "list_price_source": "ポケモンカード公式のハイクラスパック1パック550円（税込）×10パックで換算（トレカ日和 定価一覧・公式商品ページ確認）",
    "market_price": 24000,
-   "buyback_price": 22900,
+   "buyback_price": 22725,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 4.36,
@@ -1653,7 +1653,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認",
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認",
    "list_price_url": "https://torecabiyori.com/release/pokeca-teika-list/",
    "list_price_as_of": "2026年12月8日確認"
   },
@@ -1875,7 +1875,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "超次元の暴獣",
@@ -1897,7 +1897,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "GXバトルブースト",
@@ -1919,7 +1919,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ウルトラサン",
@@ -1937,11 +1937,11 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ウルトラムーン",
@@ -1963,7 +1963,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ウルトラフォース",
@@ -1985,7 +1985,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "禁断の光",
@@ -1996,7 +1996,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の1パック165円（税込）×30パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 77000,
-   "buyback_price": 54000,
+   "buyback_price": 52500,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 15.56,
@@ -2007,7 +2007,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ドラゴンストーム",
@@ -2029,7 +2029,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "チャンピオンロード",
@@ -2073,7 +2073,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "迅雷スパーク",
@@ -2091,11 +2091,11 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "フェアリーライズ",
@@ -2106,18 +2106,18 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の1パック165円（税込）×30パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 70000,
-   "buyback_price": 47000,
+   "buyback_price": 47500,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 14.14,
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "超爆インパクト",
@@ -2157,11 +2157,11 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "GXウルトラシャイニー",
@@ -2183,7 +2183,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "タッグボルト",
@@ -2216,7 +2216,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の1パック165円（税込）×30パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 92000,
-   "buyback_price": 86000,
+   "buyback_price": 87000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 18.59,
@@ -2227,7 +2227,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "フルメタルウォール",
@@ -2245,11 +2245,11 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ダブルブレイズ",
@@ -2260,7 +2260,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の1パック165円（税込）×30パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 100000,
-   "buyback_price": 95000,
+   "buyback_price": 90000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 20.2,
@@ -2271,7 +2271,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ジージーエンド",
@@ -2282,7 +2282,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の1パック165円（税込）×30パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 90000,
-   "buyback_price": 80500,
+   "buyback_price": 81000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 18.18,
@@ -2293,7 +2293,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "スカイレジェンド",
@@ -2359,7 +2359,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "リミックスバウト",
@@ -2370,7 +2370,7 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の1パック165円（税込）×30パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 110000,
-   "buyback_price": 102500,
+   "buyback_price": 100000,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 22.22,
@@ -2381,7 +2381,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "ドリームリーグ",
@@ -2414,18 +2414,18 @@
    "list_price": 4950,
    "list_price_source": "ポケモンカード公式の1パック165円（税込）×30パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
    "market_price": 55000,
-   "buyback_price": 53500,
+   "buyback_price": 53833,
    "prev_price": null,
    "prev_diff": null,
    "ratio": 11.11,
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "TAG TEAM GX タッグオールスターズ",
@@ -2435,11 +2435,11 @@
    "release_date_label": "2019年10月4日発売",
    "list_price": 5500,
    "list_price_source": "ポケモンカード公式のハイクラスパック1パック550円（税込）×10パックで換算（appraiser8.jp発売年表（公式商品ページから取り込んだ希望小売価格）、2026年12月9日確認）",
-   "market_price": 184400,
-   "buyback_price": 168000,
-   "prev_price": null,
-   "prev_diff": null,
-   "ratio": 33.53,
+   "market_price": 184000,
+   "buyback_price": 166667,
+   "prev_price": 184400,
+   "prev_diff": -400,
+   "ratio": 33.45,
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
@@ -2447,7 +2447,7 @@
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
-   "buyback_as_of": "2026年12月7日更新分を12月8日に確認"
+   "buyback_as_of": "2026年12月9日更新分を12月9日に確認"
   },
   {
    "name": "コレクションX",
@@ -2465,7 +2465,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
@@ -2487,7 +2487,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
    "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
    "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
@@ -2575,7 +2575,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
@@ -2704,7 +2704,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
@@ -2726,7 +2726,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
@@ -2836,7 +2836,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
@@ -3034,7 +3034,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場・定価・買取価格は未確認のため表示していません。確認でき次第、出典・確認時点付きで掲載します。",
    "buyback_source": "カードラッシュ（cardrush.media 買取価格一覧）",
    "buyback_source_url": "https://cardrush.media/pokemon/buying_prices?displayMode=リスト&limit=500&sort[key]=amount&sort[order]=desc&display_category=パック",
@@ -3223,7 +3223,7 @@
    "source": "PRICE BASE「ポケカボックス買取取引相場目安表・一覧」（PRICE BASE独自調査の取引相場目安）",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
    "checked_at": "2026-12-09",
-   "as_of": "2026年12月08日現在",
+   "as_of": "2026年12月09日現在",
    "note": "発売日は公式商品情報をもとにした発売日一覧で確認。相場はPRICE BASEの取引相場目安（2026年12月08日現在）です。",
    "buyback_source": "トレカの地図 買取相場（シュリンクあり・編集部独自調査）",
    "buyback_source_url": "https://torecamap.co.jp/column/pokeca-box-kaitori/",
@@ -4625,12 +4625,12 @@
    "as_of": "2026年12月8日確認・13店舗集計",
    "checked_at": "2026-12-08",
    "note": "最高買取14,000円。詳しくは買取チェッカーをご覧ください。",
-   "buyback_price": 14000,
+   "buyback_price": 14500,
    "release_date": "2025-08-01",
    "release_date_label": "2025年8月1日発売",
    "buyback_source": "kaitorix.app（買取X）",
    "buyback_source_url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
-   "buyback_as_of": "2026年12月8日確認・13店舗集計"
+   "buyback_as_of": "2026年12月9日確認・最高値 携帯空間"
   },
   {
    "name": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
@@ -5019,7 +5019,7 @@
   {
    "product": "30th CELEBRATION BOX",
    "store": "PRICE BASE",
-   "price": 18900,
+   "price": 19100,
    "price_kind": "market",
    "source": "price-base.com",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
@@ -5123,11 +5123,11 @@
   {
    "product": "メガシンフォニア ポケモンセンターセット",
    "store": "買取X（最高買取）",
-   "price": 14000,
+   "price": 14500,
    "price_kind": "buyback",
    "source": "kaitorix.app（買取X）",
    "source_url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
-   "as_of": "2026年12月8日確認・13店舗集計",
+   "as_of": "2026年12月9日確認・最高値 携帯空間",
    "list_price": 12800,
    "list_price_source_name": "ポケモンセンターオンライン公式一覧",
    "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
@@ -5149,7 +5149,7 @@
   {
    "product": "MEGAドリームex",
    "store": "PRICE BASE",
-   "price": 11500,
+   "price": 11200,
    "price_kind": "market",
    "source": "price-base.com",
    "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
@@ -6119,11 +6119,11 @@
     {
      "product": "メガシンフォニア ポケモンセンターセット",
      "store": "買取X（最高買取）",
-     "price": 14000,
+     "price": 14500,
      "price_kind": "buyback",
      "source": "kaitorix.app（買取X）",
      "source_url": "https://kaitorix.app/article/pokeca-shinpin-kaitori",
-     "as_of": "2026年12月8日確認・13店舗集計",
+     "as_of": "2026年12月9日確認・最高値 携帯空間",
      "list_price": 12800,
      "list_price_source_name": "ポケモンセンターオンライン公式一覧",
      "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
@@ -6169,7 +6169,9 @@
    "note": "受付終了・結果待ち。結果発表は12月17日です。応募はプレイヤーズクラブの「本人認証済み枠」と「本人未認証枠」のいずれか1つで、当選数の大半は本人認証済み枠です。1つの抽選につき1人1回まで。発送は2027年4月10日〜25日の予定です。",
    "source": "カード抽選ナビ（card-chusen.com）2026年12月のポケカ発売・抽選カレンダー（ポケモンセンターオンライン公式のお知らせと照合）",
    "source_url": "https://www.card-chusen.com/pokeca-calendar-2026-12/",
-   "checked_label": "2026年12月9日確認"
+   "checked_label": "2026年12月9日確認",
+   "apply_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+   "apply_url_kind": "応募要項"
   },
   {
    "store": "ポケモンセンターオンライン",
@@ -6183,7 +6185,9 @@
    "note": "受付終了・結果待ち。結果発表は12月16日です。応募はプレイヤーズクラブの「本人認証済み枠」と「本人未認証枠」のいずれか1つで、当選数の大半は本人認証済み枠です。1つの抽選につき1人1回まで。発送は2027年4月10日〜25日の予定です。",
    "source": "カード抽選ナビ（card-chusen.com）2026年12月のポケカ発売・抽選カレンダー（ポケモンセンターオンライン公式のお知らせと照合）",
    "source_url": "https://www.card-chusen.com/pokeca-calendar-2026-12/",
-   "checked_label": "2026年12月9日確認"
+   "checked_label": "2026年12月9日確認",
+   "apply_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+   "apply_url_kind": "応募要項"
   },
   {
    "store": "ポケモンセンターオンライン",
@@ -6197,7 +6201,9 @@
    "note": "受付終了・結果待ち。結果発表は12月16日です。応募はプレイヤーズクラブの「本人認証済み枠」と「本人未認証枠」のいずれか1つで、当選数の大半は本人認証済み枠です。1つの抽選につき1人1回まで。発送は2027年4月10日〜25日の予定です。",
    "source": "カード抽選ナビ（card-chusen.com）2026年12月のポケカ発売・抽選カレンダー（ポケモンセンターオンライン公式のお知らせと照合）",
    "source_url": "https://www.card-chusen.com/pokeca-calendar-2026-12/",
-   "checked_label": "2026年12月9日確認"
+   "checked_label": "2026年12月9日確認",
+   "apply_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+   "apply_url_kind": "応募要項"
   },
   {
    "store": "あみあみ（通販）",
@@ -6211,7 +6217,9 @@
    "note": "受付終了・結果待ち。再販6商品の抽選です。応募条件は、2025年12月4日〜2026年12月3日にあみあみ通販本店で受け取り済み商品の合計が税込5,000円以上であることと、メールマガジンの購読です。",
    "source": "tcgpromo67「ポケカ 30th CELEBRATION 抽選・予約・入荷まとめ」＋入荷Now（複数出典で照合）",
    "source_url": "https://tcgpromo67.hatenablog.com/entry/pokemon-30th-celebration-lottery",
-   "checked_label": "2026年12月9日確認"
+   "checked_label": "2026年12月9日確認",
+   "apply_url": "https://form.amiami.jp/draw20261204",
+   "apply_url_kind": "応募先"
   },
   {
    "store": "TSUTAYA築館店",
@@ -6225,7 +6233,9 @@
    "note": "受付終了・結果待ち。宮城の店舗です。当選発表は12月10日。",
    "source": "tcgpromo67「ポケカ 30th CELEBRATION 抽選・予約・入荷まとめ」",
    "source_url": "https://tcgpromo67.hatenablog.com/entry/pokemon-30th-celebration-lottery",
-   "checked_label": "2026年12月8日確認"
+   "checked_label": "2026年12月8日確認",
+   "apply_url": "https://livepocket.jp/e/81q_0",
+   "apply_url_kind": "応募先"
   },
   {
    "store": "ときわ書房本八幡スクエア店",
@@ -6267,7 +6277,9 @@
    "note": "訂正：対象は30th CELEBRATIONではありません。イオンカード限定（応募者と同一名義）。1商品につき1人（1世帯・同一住所）1回限り、お一人さま1点限り。出荷は2026年12月28日（月）以降順次、店舗受取りはできません。",
    "source": "イオンスタイルオンライン公式「ポケモンカードゲーム MEGA 拡張パック 再販3点」",
    "source_url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
-   "checked_label": "2026年12月9日確認"
+   "checked_label": "2026年12月9日確認",
+   "apply_url": "https://aeonretail.com/Page/k-lottery_pokemon_set.aspx",
+   "apply_url_kind": "応募先"
   },
   {
    "store": "イエローサブマリン各店",
@@ -6279,7 +6291,7 @@
    "apply_start": null,
    "purchase_label": "当選発表は12月12日（土）予定。購入は12月13日（日）〜12月15日（火）閉店時に応募した店舗で",
    "price_label": "定価 ニンジャスピナー 5,400円／ストームエメラルダ 6,000円",
-   "note": "本日20時締切。店頭抽選です。各店掲示ポスターのQRコードからLivePocketで応募します。2026年12月6日〜9日に発行された税込300円以上の購入または買取レシートが必要で、当選時はマイナンバーカードで本人確認をします。",
+   "note": "受付終了・結果待ち。店頭抽選です。各店掲示ポスターのQRコードからLivePocketで応募します。2026年12月6日〜9日に発行された税込300円以上の購入または買取レシートが必要で、当選時はマイナンバーカードで本人確認をします。",
    "source": "入荷Now＋ポケカ抽選ナビ＋mikeco room（複数出典で照合）",
    "source_url": "https://pokeca-chusen-navi.com/lottery/",
    "checked_label": "2026年12月9日確認",
@@ -6315,7 +6327,9 @@
    "source": "ガンギHOBBYSHOP公式「デッキビルドBOX ステラミラクル 抽選販売エントリーフォーム」",
    "source_url": "https://www.gangi.co.jp/blog/drawsale-726",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://www.gangi.co.jp/blog/drawsale-726",
+   "apply_url_kind": "応募先"
   },
   {
    "store": "ジョーシン（店頭）",
@@ -6331,7 +6345,9 @@
    "source": "ジョーシン公式（アプリ案内）＋mikeco room・トレカ日和（複数出典で照合）",
    "source_url": "https://shop.joshin.co.jp/app/",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://shop.joshin.co.jp/app/",
+   "apply_url_kind": "応募要項"
   },
   {
    "store": "しまむらパーク",
@@ -6347,7 +6363,9 @@
    "source": "しまむらパーク公式＋mikeco room・入荷Now（複数出典で照合）",
    "source_url": "https://www.shop-shimamura.com/disp/itemlist/?q=%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89&b=shimamura",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://www.shimamura.gr.jp/shimamura/featured/shimamurapark/",
+   "apply_url_kind": "応募要項"
   },
   {
    "store": "イトーヨーカドー・アリオ（一部店舗）",
@@ -6363,7 +6381,9 @@
    "source": "入荷Now＋mikeco room（複数出典で照合）",
    "source_url": "https://mikeco-room.com/resale-30thcelebration/",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://livepocket.jp/p/iu_zh",
+   "apply_url_kind": "応募要項"
   },
   {
    "store": "楽天ブックス",
@@ -6379,7 +6399,9 @@
    "source": "楽天ブックス抽選案内（mikeco room・入荷Nowで照合）",
    "source_url": "https://mikeco-room.com/resale-30thcelebration/",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://books.rakuten.co.jp/rb/18595282/",
+   "apply_url_kind": "応募先"
   },
   {
    "store": "エディオンネットショップ",
@@ -6395,7 +6417,9 @@
    "source": "エディオンネットショップ公式キャンペーンページ",
    "source_url": "https://edion-cp.com/edionnet01031",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://edion-cp.com/edionnet01031",
+   "apply_url_kind": "応募先"
   },
   {
    "store": "ゲオ",
@@ -6411,7 +6435,9 @@
    "source": "ゲオ公式お知らせ",
    "source_url": "https://geo-online.co.jp/news/792",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://draw.geo-online.co.jp/lottery/",
+   "apply_url_kind": "応募先"
   },
   {
    "store": "ヤマダデンキアプリ",
@@ -6427,7 +6453,9 @@
    "source": "フェアトレカ「ハドウシーカーの抽選・予約まとめ」＋ポケカ抽選ナビ（複数出典で照合）",
    "source_url": "https://fairtoreca.com/s/hadou-seeker.html",
    "checked_label": "2026年12月9日確認",
-   "found_at": "2026-12-09T00:30:00+09:00"
+   "found_at": "2026-12-09T00:30:00+09:00",
+   "apply_url": "https://play.google.com/store/apps/details?id=jp.co.unisys.android.yamadamobile",
+   "apply_url_kind": "応募要項"
   }
  ],
  "release_schedule": [
