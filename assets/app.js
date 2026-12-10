@@ -330,8 +330,13 @@ function initAlert(){
     renderWatches();
   });
 }
+const GO_SLUGS = {'楽天市場 eyesrail-r':'eyesrail','楽天市場 ohstore':'ohstore','楽天市場 kotakasi0217':'kotakasi','楽天市場 toyger':'toyger'};
+function linkHref(l){
+  const slug = l.slug || GO_SLUGS[l.shop];
+  return slug ? '/go/' + slug : l.url;
+}
 function linkCard(l){
-  return `<div class="card link-card">${l.image?`<img src="${esc(l.image)}" alt="${esc(l.image_alt||l.name)}" loading="lazy" onerror="this.remove()">`:''}<div class="body"><strong>${esc(l.name)}</strong><div class="fine">${esc(l.product||'')}</div><div>${esc(l.price_text)}／${esc(l.shop)}／${esc(l.reviews||'')}</div><div class="fine">${esc(l.note)}</div><a class="btn" href="${esc(l.url)}" target="_blank" rel="sponsored nofollow noopener">${esc(l.label||'楽天市場で見る')}</a></div></div>`;
+  return `<div class="card link-card">${l.image?`<img src="${esc(l.image)}" alt="${esc(l.image_alt||l.name)}" loading="lazy" onerror="this.remove()">`:''}<div class="body"><strong>${esc(l.name)}</strong><div class="fine">${esc(l.product||'')}</div><div>${esc(l.price_text)}／${esc(l.shop)}／${esc(l.reviews||'')}</div><div class="fine">${esc(l.note)}</div><a class="btn" href="${esc(linkHref(l))}" target="_blank" rel="sponsored nofollow noopener">${esc(l.label||'楽天市場で見る')}</a></div></div>`;
 }
 function renderLinks(){
   if(el('links')) el('links').innerHTML = DATA.affiliate_links.map(linkCard).join('');

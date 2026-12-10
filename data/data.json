@@ -6804,6 +6804,7 @@
  "affiliate_links": [
   {
    "image": "./assets/recommended-eyesrail.jpg",
+ "slug": "eyesrail",
    "image_alt": "EYESRAIL Boxx Guardian BOXローダーのサムネイル",
    "label": "楽天市場 eyesrail-rで見る",
    "name": "EYESRAIL Boxx Guardian BOXローダー",
@@ -6816,6 +6817,7 @@
   },
   {
    "image": "./assets/recommended-ohstore.jpg",
+ "slug": "ohstore",
    "image_alt": "コレクター共同開発 ポケモンカードBOXローダーのサムネイル",
    "label": "楽天市場 ohstoreで見る",
    "name": "コレクター共同開発 BOXローダー",
@@ -6828,6 +6830,7 @@
   },
   {
    "image": "./assets/recommended-kotakasi.jpg",
+ "slug": "kotakasi",
    "image_alt": "ポケモンカード boxケース ローダーのサムネイル",
    "label": "楽天市場 kotakasi0217で見る",
    "name": "ポケモンカード boxケース ローダー",
@@ -6840,6 +6843,7 @@
   },
   {
    "image": "./assets/recommended-toyger.jpg",
+ "slug": "toyger",
    "image_alt": "CEO Storage アルミ製アタッシュケースのサムネイル",
    "label": "楽天市場 toygerで見る",
    "name": "CEO Storage アルミ製アタッシュケース",
