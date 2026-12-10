@@ -9,7 +9,7 @@
    "boxes": 189,
    "limited_sets": 25,
    "events": 22,
-   "store_prices": 60,
+   "store_prices": 62,
    "buyback_checker_products": 17,
    "list_price_confirmed": 189,
    "list_price_total": 214,
@@ -5600,6 +5600,32 @@
    "list_price_source_name": "ポケモンセンターオンライン公式一覧",
    "list_price_source_url": "https://www.pokemoncenter-online.com/pokemon-card-game/?prefn1=releaseType&prefv1=3",
    "list_price_checked_label": "2026年12月8日確認（公式一覧で12,800円）"
+  },
+  {
+   "product": "30th CELEBRATION FUTURISTIC BOX",
+   "store": "PRICE BASE",
+   "price": 48500,
+   "price_kind": "market",
+   "source": "price-base.com",
+   "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
+   "as_of": "2026年12月10日現在・シュリンク付き未開封美品基準の相場目安",
+   "list_price": 27500,
+   "list_price_source_name": "ポケモンセンターオンライン",
+   "list_price_source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+   "list_price_checked_label": "2026年12月8日確認"
+  },
+  {
+   "product": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
+   "store": "PRICE BASE",
+   "price": 12300,
+   "price_kind": "market",
+   "source": "price-base.com",
+   "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
+   "as_of": "2026年12月10日現在・シュリンク付き未開封美品基準の相場目安",
+   "list_price": 6200,
+   "list_price_source_name": "ポケモンセンターオンライン",
+   "list_price_source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+   "list_price_checked_label": "2026年12月8日確認"
   }
  ],
  "buyback_checker": [
@@ -6055,6 +6081,19 @@
      "list_price_source_name": "ポケモンセンターオンライン",
      "list_price_source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
      "list_price_checked_label": "2026年12月8日確認"
+    },
+    {
+     "product": "30th CELEBRATION FUTURISTIC BOX",
+     "store": "PRICE BASE",
+     "price": 48500,
+     "price_kind": "market",
+     "source": "price-base.com",
+     "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
+     "as_of": "2026年12月10日現在・シュリンク付き未開封美品基準の相場目安",
+     "list_price": 27500,
+     "list_price_source_name": "ポケモンセンターオンライン",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+     "list_price_checked_label": "2026年12月8日確認"
     }
    ],
    "checked_at": "2026-12-10"
@@ -6164,7 +6203,21 @@
    "min_buyback": null,
    "market_price": 12300,
    "buyback_store_count": 0,
-   "rows": [],
+   "rows": [
+    {
+     "product": "30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー",
+     "store": "PRICE BASE",
+     "price": 12300,
+     "price_kind": "market",
+     "source": "price-base.com",
+     "source_url": "https://price-base.com/useful/pokacabox-kaitorilist",
+     "as_of": "2026年12月10日現在・シュリンク付き未開封美品基準の相場目安",
+     "list_price": 6200,
+     "list_price_source_name": "ポケモンセンターオンライン",
+     "list_price_source_url": "https://www.pokemoncenter-online.com/news/?id=20261127",
+     "list_price_checked_label": "2026年12月8日確認"
+    }
+   ],
    "checked_at": "2026-12-10"
   }
  ],
