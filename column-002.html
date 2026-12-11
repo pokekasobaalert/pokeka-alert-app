@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第2回：ポケカ相場の値動きチェックを自動化するMuseプロンプト | コラム「ポケカ×Muse活用例」</title>
+<meta name="description" content="BOX相場と買取価格の巡回を1日2回自動化し、「動いたもの・不変・未確認」を分けて記録する運用を公開。コピペで使える値動きチェック用プロンプトつき。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2238%22%20rx%3D%226%22%20fill%3D%22%23d4af37%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2212%22%20rx%3D%226%22%20fill%3D%22%23b8912a%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%2238%22%20fill%3D%22%23f5d76e%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2245%22%20r%3D%225%22%20fill%3D%22%237a5b12%22%2F%3E%3C%2Fsvg%3E">
+<meta property="og:title" content="第2回：ポケカ相場の値動きチェックを自動化するMuseプロンプト | コラム「ポケカ×Muse活用例」">
+<meta property="og:description" content="BOX相場と買取価格の巡回を1日2回自動化し、「動いたもの・不変・未確認」を分けて記録する運用を公開。コピペで使える値動きチェック用プロンプトつき。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pokeka-alert-app.pages.dev/column-002.html">
+<meta property="og:site_name" content="ポケカBOX相場・予約アラート">
+<meta property="og:image" content="https://pokeka-alert-app.pages.dev/assets/hakomaru.webp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@pokeka_alert">
+<meta name="twitter:title" content="第2回：ポケカ相場の値動きチェックを自動化するMuseプロンプト">
+<meta name="twitter:description" content="BOX相場と買取価格の巡回を1日2回自動化し、「動いたもの・不変・未確認」を分けて記録する運用を公開。コピペで使える値動きチェック用プロンプトつき。">
+<link rel="stylesheet" href="./assets/style.css">
+<style>
+.article p{margin:.9em 0}
+.article ul{margin:.6em 0.6em 1.2em;padding:0}
+.article li{margin:.3em 0}
+.prompt-box{background:#10161e;border:1px solid #3a4656;border-radius:12px;padding:16px;margin:16px 0}
+.prompt-box pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;line-height:1.7;margin:0;color:#f2f2f2}
+.note-box{background:#161d27;border:1px solid #2a3442;border-left:4px solid #d4af37;border-radius:8px;padding:12px 16px;margin:16px 0}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6313911437531601" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">売り時チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a><a href="./column.html" aria-current="page">コラム</a></div></nav>
+<header class="site-head"><div class="wrap">
+<p class="small"><a href="./column.html">← コラム一覧に戻る</a></p>
+<h1>ポケカ×Muse活用例 第2回：ポケカ相場の値動きチェックを自動化するMuseプロンプト（毎日運用して検証済み）</h1>
+<p class="small">2026年12月11日／コラム「ポケカ×Muse活用例」第2回</p>
+</div></header>
+<main><div class="wrap article">
+<p>「昨日まで定価近くだったBOXが、気づいたら跳ねていた」「売ろうと思っていたら、買取が下がっていた」——ポケカの相場は、毎日少しずつ動きます。全部の商品を毎朝手作業で見比べるのは、商品数が増えるほど現実的ではありません。</p>
+<p>このサイト「ポケカBOX相場・予約アラート」では、相場と買取の巡回チェックをAIアシスタント「Muse」に任せ、朝9時と夜21時の1日2回、自動で同期しています。第2回は、その「値動きチェックの自動化」のやり方と、コピペで使えるプロンプトを紹介します。実際に毎日運用して検証した内容だけを書きます。</p>
+
+<h2>うちが実際に毎日やっていること</h2>
+<ul>
+<li><strong>1日2回の定期同期</strong>：朝9時と夜21時に、BOX相場・限定セット相場・買取価格・抽選情報を集めてサイトに反映しています。夜のSNS投稿も、21時の同期で相場を反映させてから作る順番にしています。</li>
+<li><strong>BOXと限定セットは分ける</strong>：相場表示ではBOXと限定セットを混ぜず、別ページ・別集計にしています。性質の違うものを同じ一覧に並べると、値動きの読み違いが起きるためです。</li>
+<li><strong>定価はポケモンセンターオンラインの価格</strong>：相場との比較の基準になる定価は、公式のポケモンセンターオンラインの価格を使っています。</li>
+<li><strong>出典と時点を必ず付ける</strong>：相場はPRICE BASE「ポケカボックス買取取引相場目安表・一覧」など、確認した情報源と「何日時点か」をデータに残しています。XなどのSNS投稿は価格の参照元にはしていません（根拠が薄いため、2026年12月9日に参照元から外しました）。</li>
+<li><strong>読めなかったら無理に更新しない</strong>：たとえば2026年12月11日朝の同期では、買取情報サイトの1つ（カードラッシュ）の一覧を直接取得できなかったため、その分は「本日未検証」として現行値を維持しました。推測で新しい数字を作ることはしません。</li>
+</ul>
+<p>規模感として、2026年12月11日朝の同期時点（出典：当サイトの公開データ）では、BOX189件・限定セット25件・抽選23件を掲載しています。この件数を人力で毎朝・毎晩見比べるのは無理なので、「前回と比べて変わったものだけ」を拾う設計にしています。</p>
+
+<h2>実例：2026年12月11日朝の値動き</h2>
+<p>実際にその朝の同期で動いたのは、相場では2件だけでした（出典：PRICE BASE「ポケカボックス買取取引相場目安表・一覧」2026年12月11日現在、当サイト公開データ）。</p>
+<ul>
+<li>ホワイトフレア：20,000円 → 20,100円</li>
+<li>TAG TEAM GX タッグオールスターズ：184,000円 → 183,000円</li>
+</ul>
+<p>買取では、買取X（2026年12月11日時点）でメガシンフォニアが7,400円 → 7,500円に更新されました。逆に「変わらなかった」ことも大事な情報で、ポケモンカード151は40,000円で不変でした。こうして「動いたもの・動かなかったもの」を分けて記録すると、SNS投稿でも「今日はこの2件だけ動いた」と正直に言えます。</p>
+
+<h2>コピペで使える値動きチェック用プロンプト</h2>
+<p>自分の持ちBOXや気になる商品だけを追いたい人向けに、うちの運用ルールをそのままプロンプト化しました。商品名と前回の価格を書き換えて、Web検索ができるAIに貼ってください。</p>
+<div class="prompt-box"><pre>あなたはポケモンカードの相場・買取価格を調べる担当です。
+次の商品について、現在の相場と買取価格を調べて、前回価格と比べてください。
+
+商品名／前回の相場／前回の買取価格：
+・◯◯◯◯ ／ ◯◯,◯◯◯円 ／ ◯◯,◯◯◯円
+・◯◯◯◯ ／ ◯◯,◯◯◯円 ／ ◯◯,◯◯◯円
+
+商品ごとに、以下を報告してください。
+・現在の相場（確認した情報源の名前と、確認した日時を必ず付ける）
+・現在の買取価格（同上。最高額の店舗名も）
+・前回からの変動額と変動率
+・定価（ポケモンセンターオンラインの価格）との差
+
+ルール：
+1. 情報源は価格情報サイトや買取店の公式ページを優先してください。SNSの投稿やまとめサイトの数字は、そのまま採用しないでください。
+2. 確認できなかった価格は推測で埋めず、「未確認（前回値を維持）」と書いてください。
+3. BOXと限定セット（デッキセット等）は分けて報告し、同じ一覧に混ぜないでください。
+4. 変動がなかった商品は「不変」と明記してください。動いた商品だけを報告しないでください。
+5. 最後に「今日いちばん動いた商品」と「出典一覧」をまとめてください。</pre></div>
+<p>ポイントはルール2と4です。AIは「何か報告しなければ」と思うと、読めなかった価格を推測で埋めたり、動いた商品だけを拾って「全体が上がっている」ような印象を作ったりします。「未確認は未確認」「不変も明記」と先に縛ることで、その事故を減らせます。うちの同期でも、取得できなかった情報源は未検証として現行値を維持する運用にしています。</p>
+
+<h2>注意点：自動化しても残る落とし穴</h2>
+<div class="note-box"><p>相場・買取の数字は「確認した時点」のものです。特に買取価格は店舗の在庫状況でその日のうちに変わります。売る・買う判断の直前には、必ず店舗の公式ページで最新の価格と条件（未開封・シュリンク有無など）を確認してください。</p></div>
+<ul>
+<li><strong>出典が1つだけの数字は疑う</strong>：うちは相場・買取とも複数の情報源を巡回し、食い違ったら公式・一次情報に近い方を優先します。</li>
+<li><strong>「相場」と「買取」と「販売価格」は別物</strong>：混ぜて比べると判断を誤ります。プロンプトでも分けて報告させてください。</li>
+<li><strong>自動化は下調べ</strong>：AIの巡回結果は「今日見るべき商品を絞る」ためのもので、最終確認は公式ページで、がうちの結論です。</li>
+</ul>
+
+<h2>まとめ</h2>
+<ul>
+<li>値動きチェックは「前回と比べて変わったもの＋不変の明記」で回すと、毎日続けられる</li>
+<li>プロンプトには「公式・一次情報優先／未確認は推測で埋めない／出典と時点必須／BOXと限定セットを分ける」を入れる</li>
+<li>うちはこの方式で1日2回同期し、出典と確認時点つきでサイトに掲載しています</li>
+</ul>
+<p>実際の相場は<a href="./box.html">BOX相場</a>と<a href="./limited.html">限定セット</a>のページで、抽選は<a href="./events.html">抽選・新弾ページ</a>で毎日更新しています。「3秒で今日やることが分かる」を目指した画面なので、ぜひ覗いてみてください。</p>
+<p>次回は、SNS投稿（相場まとめ・抽選まとめ）の作り方を予定しています。</p>
+</div></main>
+<footer><div class="wrap">
+<section class="footer-aff"><h2>おすすめリンク</h2><p class="small">※PRを含みます。このおすすめリンクはアフィリエイト広告です。リンク先で購入された場合、当サイトに報酬が入ることがあります。価格は掲載時点のもので、変動します。</p><div id="footer-links"></div></section>
+<nav>
+<a href="./column.html">コラム</a>
+<a href="./privacy.html">プライバシーポリシー</a>
+<a href="./disclaimer.html">免責事項</a>
+<a href="./about.html">運営者情報</a>
+<a href="./contact.html">お問い合わせ</a>
+</nav>
+<section class="footer-sns"><h2>更新通知はSNSで</h2><p class="small">相場の変動・値上がり速報・抽選の締切リマインドは、SNSでお知らせしています。フォローして最新情報を受け取ってください。</p><div class="sns-links"><a href="https://x.com/pokeka_alert" target="_blank" rel="noopener">X @pokeka_alert</a><a href="https://www.instagram.com/pokeka_alert/" target="_blank" rel="noopener">Instagram @pokeka_alert</a><a href="https://www.threads.net/@pokeka_alert" target="_blank" rel="noopener">Threads @pokeka_alert</a></div></section>
+<p class="small">ポケカBOX相場アラート</p>
+<p class="small">© 2026 ポケカBOX相場アラート</p>
+<p class="small">「ポケモン」「ポケットモンスター」は任天堂・クリーチャーズ・ゲームフリークの登録商標です。当サイトは公式サイトではありません。</p>
+</div></footer>
+<script src="./assets/app.js"></script>
+</body>
+</html>
