@@ -163,3 +163,60 @@ h2{margin:1.6em 0 .7em;padding-bottom:8px}
 .price-table .t-date{white-space:nowrap;color:var(--muted)}
 /* ヒーローの代替フェイス（画像が無いときにSVGを表示） */
 .hero-face{width:96px;height:96px;flex-shrink:0;display:none}
+
+/* ===== デザイン一新（2026-12-12）白基調×漫画風 =====
+   Google公式design.md / gemini-frontend-design / a11y-debugging 適用
+   太い黒枠＋影、集中線ヒーロー、数字特大、上昇赤・下落青・買取緑 */
+:root{
+  --gold:#b8860b; --gold-deep:#ffd60a;
+  --up:#e63946; --up-bg:#ffe5e8;
+  --down:#1d6fd1; --down-bg:#e3f0ff;
+  --buy:#0a7d4f; --buy-bg:#e2f5ec;
+  --bg:#fffdf5; --surface:#ffffff; --surface2:#fff7d6; --border:#1a1a1a;
+  --text:#1a1a1a; --muted:#4a4a4a; --fine:#6b6b6b;
+}
+body{background:var(--bg);color:var(--text)}
+a{color:var(--down)}
+h1{font-size:2rem;font-weight:900;line-height:1.25}
+h2{border-bottom:none;border-left:10px solid var(--gold-deep);padding:2px 0 2px 12px;font-weight:900}
+.card{background:#fff;border:3px solid #1a1a1a;border-radius:16px;box-shadow:5px 5px 0 #1a1a1a}
+.card-hot{background:#fff1f2;border:3px solid var(--up);box-shadow:5px 5px 0 var(--up)}
+.card-deadline{border:3px solid var(--up);box-shadow:5px 5px 0 var(--up)}
+.price{color:#1a1a1a;font-size:2.2rem;font-weight:900}
+.small{color:var(--muted)} .fine{color:var(--fine)} .dim{color:var(--muted)}
+.site-nav{background:#e8f6ff;border-bottom:3px solid #1a1a1a}
+.site-nav a{background:#fff;border:2px solid #1a1a1a;color:#1a1a1a;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.site-nav a[aria-current="page"]{background:var(--gold-deep);color:#1a1a1a;border-color:#1a1a1a}
+.hero{background:repeating-conic-gradient(from 0deg at 88% 25%,#fff3b0 0 6deg,#fffdf5 6deg 12deg);border:3px solid #1a1a1a;border-radius:18px;box-shadow:6px 6px 0 #1a1a1a}
+.hero-img{border:3px solid #1a1a1a}
+.trust-line{color:#1a1a1a}
+.stat{background:#fff;border:2px solid #1a1a1a;box-shadow:3px 3px 0 #1a1a1a}
+.stat strong{color:var(--up)}
+.btn{background:var(--gold-deep);color:#1a1a1a;border:2px solid #1a1a1a;box-shadow:3px 3px 0 #1a1a1a;min-height:44px}
+.btn-sub{background:#fff;color:#1a1a1a;border:2px solid #1a1a1a;min-height:44px}
+.page-card{background:#fff;border:3px solid #1a1a1a;box-shadow:5px 5px 0 #1a1a1a;color:#1a1a1a}
+.page-card strong{color:#1a1a1a} .page-card span{color:var(--muted)}
+.ratio-badge{background:var(--gold-deep);color:#1a1a1a;border:2px solid #1a1a1a}
+.diff-up{background:var(--up-bg);color:var(--up)} .diff-down{background:var(--down-bg);color:var(--down)} .diff-flat{background:#eee;color:#555}
+.buyback-box{background:var(--buy-bg);border:2px solid #1a1a1a}
+.buyback-price{color:var(--buy)} .gap{color:#333} .gap-plus{color:var(--buy)}
+.remain-big{color:var(--up)}
+.sell-cell{background:#fff;border:2px solid #1a1a1a;box-shadow:3px 3px 0 #1a1a1a}
+.sell-badge{background:var(--gold-deep);color:#1a1a1a;border:2px solid #1a1a1a}
+.badge-hot{background:var(--up);color:#fff} .badge-rise{background:var(--up-bg);color:var(--up)}
+.badge-new{background:var(--up);color:#fff} .badge-soon{background:var(--gold-deep);color:#1a1a1a}
+.badge-open,.badge-official{background:var(--buy-bg);color:var(--buy)}
+.badge-ended,.badge-none{background:#eee;color:#666} .badge-leak{background:#fff3b0;color:#7a5b00}
+.num-gold{color:#1a1a1a} .num-buy{color:var(--buy)} .num-up{color:var(--up)} .num-down{color:var(--down)}
+.picker{background:#fff;border:3px solid #1a1a1a;box-shadow:5px 5px 0 #1a1a1a}
+.picker-step label .step-no{background:var(--gold-deep);color:#1a1a1a;border:2px solid #1a1a1a}
+.picker-step select{background:#fff;color:#1a1a1a;border:2px solid #1a1a1a;min-height:48px}
+.controls input,.controls select{background:#fff;color:#1a1a1a;border:2px solid #1a1a1a;min-height:48px}
+.view-toggle button{background:#fff;color:#1a1a1a;border:2px solid #1a1a1a;min-height:48px}
+.view-toggle button[aria-pressed="true"]{background:var(--gold-deep);color:#1a1a1a;border-color:#1a1a1a}
+th,td{border-bottom:2px solid #ddd}
+.ad-slot{border:2px dashed #999;background:#fafafa;color:#777}
+.sns-links a{background:#fff;border:2px solid #1a1a1a;color:#1a1a1a;box-shadow:3px 3px 0 #1a1a1a;min-height:44px;display:inline-flex;align-items:center}
+.footer-aff,.footer-sns{border-top:3px solid #1a1a1a}
+summary{color:var(--down)}
+.recent-toggle{background:#fff;border:2px solid #1a1a1a}
