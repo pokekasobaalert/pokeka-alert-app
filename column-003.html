@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第3回：ポケカSNS投稿（相場まとめ・抽選まとめ）をAIで作る手順 | コラム「ポケカ×Muse活用例」</title>
+<meta name="description" content="朝の抽選まとめ・昼の相場まとめ・夕方の締切リマインドを毎日作る運用を公開。数字を冒頭に置く型、Xの文字数ルール、画像の目視チェック、コピペ用プロンプトつき。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2238%22%20rx%3D%226%22%20fill%3D%22%23d4af37%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2212%22%20rx%3D%226%22%20fill%3D%22%23b8912a%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%2238%22%20fill%3D%22%23f5d76e%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2245%22%20r%3D%225%22%20fill%3D%22%237a5b12%22%2F%3E%3C%2Fsvg%3E">
+<meta property="og:title" content="第3回：ポケカSNS投稿（相場まとめ・抽選まとめ）をAIで作る手順 | コラム「ポケカ×Muse活用例」">
+<meta property="og:description" content="朝の抽選まとめ・昼の相場まとめ・夕方の締切リマインドを毎日作る運用を公開。数字を冒頭に置く型、Xの文字数ルール、画像の目視チェック、コピペ用プロンプトつき。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pokeka-alert-app.pages.dev/column-003.html">
+<meta property="og:site_name" content="ポケカBOX相場・予約アラート">
+<meta property="og:image" content="https://pokeka-alert-app.pages.dev/assets/hakomaru.webp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@pokeka_alert">
+<meta name="twitter:title" content="第3回：ポケカSNS投稿（相場まとめ・抽選まとめ）をAIで作る手順">
+<meta name="twitter:description" content="朝の抽選まとめ・昼の相場まとめ・夕方の締切リマインドを毎日作る運用を公開。数字を冒頭に置く型、Xの文字数ルール、画像の目視チェック、コピペ用プロンプトつき。">
+<link rel="stylesheet" href="./assets/style.css">
+<style>
+.article p{margin:.9em 0}
+.article ul{margin:.6em 0.6em 1.2em;padding:0}
+.article li{margin:.3em 0}
+.prompt-box{background:#10161e;border:3px solid #1a1a1a;border-radius:12px;box-shadow:4px 4px 0 #1a1a1a;padding:16px;margin:16px 0}
+.prompt-box pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;line-height:1.7;margin:0;color:#f2f2f2}
+.note-box{background:#fff7d6;color:#1a1a1a;border:3px solid #1a1a1a;border-left:10px solid #ffd60a;border-radius:12px;box-shadow:4px 4px 0 #1a1a1a;padding:12px 16px;margin:16px 0}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6313911437531601" crossorigin="anonymous"></script>
+</head>
+<body>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./index.html">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">売り時チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a><a href="./column.html" aria-current="page">コラム</a></div></nav>
+<header class="site-head"><div class="wrap">
+<p class="small"><a href="./column.html">← コラム一覧に戻る</a></p>
+<h1>ポケカ×Muse活用例 第3回：ポケカSNS投稿（相場まとめ・抽選まとめ）をAIで作る手順（毎日運用して検証済み）</h1>
+<p class="small">2026年12月14日／コラム「ポケカ×Muse活用例」第3回</p>
+</div></header>
+<main><div class="wrap article">
+<p>相場を調べるだけでは、誰にも届きません。このサイトでは、調べた結果を毎日SNS投稿に変えて届けています。ただ、毎朝ゼロから文章と画像を作るのは続きません。第3回は、うちが実際に毎日回している「投稿の型」と、コピペで使えるプロンプトを紹介します。実際に運用して検証した内容だけを書きます。</p>
+
+<h2>うちが実際に毎日やっていること</h2>
+<ul>
+<li><strong>朝9時：抽選まとめ</strong>。受付中の抽選を締切が近い順に並べ、本日締切を目立たせます。応募条件・価格・締切時刻は店舗公式の告知で確認したものだけを載せます。</li>
+<li><strong>昼11時：相場まとめ</strong>。発売から約3年以内のBOXから8〜12商品を選び、BOX名／定価／相場／前日比を株チャート風の一覧画像にします。上昇は赤、下落は青で、数字を大きく読みやすくするのが決まりです。BOXと限定セットは分けて表示します。</li>
+<li><strong>夕方19時：締切リマインド等</strong>。その日の締切や、夜の相場反映後に伝えたい変化を出します。</li>
+<li><strong>数字は冒頭に</strong>。本文の1行目に「いちばん動いた商品と金額」を置きます。スクロールを止めるのは、結論の数字だからです。</li>
+<li><strong>画像は毎回生成し、目視チェック</strong>。キャラクター「はこまる」の吹き出し付き画像を毎回作り、数字の大きさ、出典と時点の表示、文字化け、スマホ幅での崩れを項目ごとに確認してから投稿します。「生成できた＝完了」にしないのが決まりです。</li>
+</ul>
+
+<h2>実例：2026年12月14日昼の相場まとめ</h2>
+<p>この日の昼投稿は、公開版データ（出典：PRICE BASE「ポケカボックス買取取引相場目安表・一覧」2026年12月14日現在、当サイト公開データ）から12商品を選びました。前日比で動いたのは5件で、最大はアビスアイの6,000円→7,800円（+1,800円）でした。ほかにメガブレイブ+400円、メガシンフォニア+400円、インフェルノX+300円、超電ブレイカー-500円で、残り7商品は±0でした。</p>
+<p>本文はこの型です（実際に用意した文面）。</p>
+<div class="prompt-box"><pre>アビスアイ 定価6,000円→相場7,800円、前日比+1,800円📈
+12/14(月) 今日のBOX相場まとめ
+メガブレイブ・メガシンフォニアは+400円、インフェルノXは+300円、超電ブレイカーは-500円
+全12BOXの相場表は画像でチェックしてね👇
+#ポケカ #ポケカ相場 #ポケモンカード</pre></div>
+<p>ポイントは、動かなかった商品を無理に話題にしないことです。「12商品中5件だけ動いた」と正直に出す方が、毎日見てくれる人の信頼になります。</p>
+
+<h2>コピペで使える投稿作成プロンプト</h2>
+<p>自分の相場メモから投稿文を作りたい人向けに、うちの型をそのままプロンプト化しました。数字の部分を自分の確認済みデータに書き換えてください。</p>
+<div class="prompt-box"><pre>あなたはポケモンカードの相場情報をSNSで発信する担当です。
+以下の確認済みデータだけを使って、投稿文を1本作ってください。
+
+データ（出典：◯◯◯◯、◯年◯月◯日現在）：
+・商品名／定価／相場／前日比
+・◯◯◯◯／◯,◯◯◯円／◯,◯◯◯円／+◯◯◯円
+・◯◯◯◯／◯,◯◯◯円／◯,◯◯◯円／±0円
+
+作り方：
+1. 1行目に「いちばん動いた商品名・定価→相場・前日比」を置く
+2. 2行目に日付と「今日のBOX相場まとめ」
+3. 3行目に、その他の変動を短くまとめる（不変の商品は無理に書かない）
+4. 最後に「全◯BOXの相場表は画像でチェックしてね👇」とハッシュタグ3つまで
+
+ルール：
+・データにない数字・理由・予想を足さない。値動きの原因が未確認なら書かない
+・BOXと限定セットを同じ一覧に混ぜない
+・定価はポケモンセンターオンラインの価格を使う
+・X向けは加重280文字以内（日本語1文字=2、URL=23）で数えて報告する
+・URLは本文に入れず、追加ポスト（リプ）用に分けて出す
+・アフィリエイトリンクを含む場合は「※PRを含みます」を必ず明記する
+・最後に、使った出典と確認日時を1行で添える</pre></div>
+
+<h2>注意点：自動化しても残る落とし穴</h2>
+<div class="note-box"><p>投稿の数字は「確認した時点」のものです。相場・買取・抽選条件は変わるので、買う・売る・応募する直前には必ず店舗や公式ページで最新情報を確認してください。</p></div>
+<ul>
+<li><strong>予約投稿が失敗することがある</strong>：うちでもInstagramの予約投稿がエラー（403）になり、即時投稿に切り替えた日があります。「予約したつもり」で終わらせず、公開URLまで確認する運用にしています。</li>
+<li><strong>画像の数字は目視で照合</strong>：AI生成画像は数字や文字を間違えることがあります。全行の商品名・定価・相場・前日比を元データと1行ずつ照合してから出します。</li>
+<li><strong>出典確認・推測で埋めない・公式優先</strong>：抽選の締切や条件はまとめサイトの転記ではなく店舗公式で確認し、確認できないものは載せません。値動きの理由も、裏が取れなければ書きません。</li>
+<li><strong>PR表記を忘れない</strong>：アフィリエイトリンクを入れる投稿には「※PRを含みます」を明記します。リンクのない投稿には付けません。</li>
+</ul>
+
+<h2>まとめ</h2>
+<ul>
+<li>投稿は「朝＝抽選、昼＝相場、夕方＝締切」の型を決めると毎日続けられる</li>
+<li>本文は数字を冒頭に、動いたものだけ正直に。画像は目視チェックしてから</li>
+<li>プロンプトには「データ外の数字を足さない／出典と時点必須／PR表記／文字数を数える」を入れる</li>
+</ul>
+<p>実際の相場は<a href="./box.html">BOX相場</a>と<a href="./limited.html">限定セット</a>のページで、抽選は<a href="./events.html">抽選・新弾ページ</a>で毎日更新しています。SNSでも同じ数字を出しているので、ぜひ覗いてみてください。</p>
+<p>次回は、締切リマインドの仕組みか、はこまる画像の作り方を予定しています。</p>
+</div></main>
+<footer><div class="wrap">
+<section class="footer-aff"><h2>おすすめリンク</h2><p class="small">※PRを含みます。このおすすめリンクはアフィリエイト広告です。リンク先で購入された場合、当サイトに報酬が入ることがあります。価格は掲載時点のもので、変動します。</p><div id="footer-links"></div></section>
+<nav>
+<a href="./column.html">コラム</a>
+<a href="./privacy.html">プライバシーポリシー</a>
+<a href="./disclaimer.html">免責事項</a>
+<a href="./about.html">運営者情報</a>
+<a href="./contact.html">お問い合わせ</a>
+</nav>
+<section class="footer-sns"><h2>更新通知はSNSで</h2><p class="small">相場の変動・値上がり速報・抽選の締切リマインドは、SNSでお知らせしています。フォローして最新情報を受け取ってください。</p><div class="sns-links"><a href="https://x.com/pokeka_alert" target="_blank" rel="noopener">X @pokeka_alert</a><a href="https://www.instagram.com/pokeka_alert/" target="_blank" rel="noopener">Instagram @pokeka_alert</a><a href="https://www.threads.net/@pokeka_alert" target="_blank" rel="noopener">Threads @pokeka_alert</a></div></section>
+<p class="small">ポケカBOX相場アラート</p>
+<p class="small">© 2026 ポケカBOX相場アラート</p>
+<p class="small">「ポケモン」「ポケットモンスター」は任天堂・クリーチャーズ・ゲームフリークの登録商標です。当サイトは公式サイトではありません。</p>
+</div></footer>
+<script src="./assets/app.js"></script>
+</body>
+</html>
