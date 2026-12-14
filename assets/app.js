@@ -335,13 +335,22 @@ function linkHref(l){
   const slug = l.slug || GO_SLUGS[l.shop];
   return slug ? '/go/' + slug : l.url;
 }
+const AFF_ORDER = ['kotakasi','eyesrail','toyger','ohstore'];
+const AFF_BADGE = {'kotakasi':'まとめ買い向き・最安','eyesrail':'UVカット・ブランド品','toyger':'大容量・シングル保管向き','ohstore':'入門向け'};
+function sortedLinks(){
+  return [...DATA.affiliate_links].sort((a,b)=>{
+    const ia=AFF_ORDER.indexOf(a.slug||GO_SLUGS[a.shop]); const ib=AFF_ORDER.indexOf(b.slug||GO_SLUGS[b.shop]);
+    return (ia<0?99:ia)-(ib<0?99:ib);
+  });
+}
 function linkCard(l){
-  return `<div class="card link-card">${l.image?`<img src="${esc(l.image)}" alt="${esc(l.image_alt||l.name)}" loading="lazy" onerror="this.remove()">`:''}<div class="body"><strong>${esc(l.name)}</strong><div class="fine">${esc(l.product||'')}</div><div>${esc(l.price_text)}／${esc(l.shop)}／${esc(l.reviews||'')}</div><div class="fine">${esc(l.note)}</div><a class="btn" href="${esc(linkHref(l))}" target="_blank" rel="sponsored nofollow noopener">${esc(l.label||'楽天市場で見る')}</a></div></div>`;
+  const badge=AFF_BADGE[l.slug||GO_SLUGS[l.shop]];
+  return `<div class="card link-card">${l.image?`<img src="${esc(l.image)}" alt="${esc(l.image_alt||l.name)}" loading="lazy" onerror="this.remove()">`:''}<div class="body">${badge?`<span class="badge">${esc(badge)}</span> `:''}<strong>${esc(l.name)}</strong><div class="fine">${esc(l.product||'')}</div><div>${esc(l.price_text)}／${esc(l.shop)}／${esc(l.reviews||'')}</div><div class="fine">${esc(l.note)}</div><a class="btn" href="${esc(linkHref(l))}" target="_blank" rel="sponsored nofollow noopener">${esc(l.label||'楽天市場で見る')}</a></div></div>`;
 }
 function renderLinks(){
-  if(el('links')) el('links').innerHTML = DATA.affiliate_links.map(linkCard).join('');
-  if(el('footer-links')) el('footer-links').innerHTML = DATA.affiliate_links.map(linkCard).join('');
-  if(el('context-aff')) el('context-aff').innerHTML = DATA.affiliate_links.map(linkCard).join('');
+  if(el('links')) el('links').innerHTML = sortedLinks().map(linkCard).join('');
+  if(el('footer-links')) el('footer-links').innerHTML = sortedLinks().map(linkCard).join('');
+  if(el('context-aff')) el('context-aff').innerHTML = sortedLinks().map(linkCard).join('');
   if(el('sources')) el('sources').innerHTML = DATA.sources.map(s=>'<li>'+(s.url?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+esc(s.name)+'</a>':esc(s.name))+(s.role?' <span class="fine">'+esc(s.role)+'</span>':'')+'</li>').join('');
 }
 async function load(){
