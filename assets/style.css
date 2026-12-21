@@ -220,3 +220,8 @@ th,td{border-bottom:2px solid #ddd}
 .footer-aff,.footer-sns{border-top:3px solid #1a1a1a}
 summary{color:var(--down)}
 .recent-toggle{background:#fff;border:2px solid #1a1a1a}
+
+/* 宝蔵院みくじ仕様（2026-12-21）: 白基調・漫画風は維持し、キャラ画像と名前だけ置き換え */
+.brand-kicker{font-weight:900;color:#4b1470;margin:0 0 2px;letter-spacing:.04em}
+.hero-pair{width:min(420px,100%);aspect-ratio:16/9;object-fit:cover;border:3px solid #1a1a1a;border-radius:14px;flex-shrink:1}
+@media (max-width:480px){.hero-pair{width:100%}}

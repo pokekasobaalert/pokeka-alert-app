@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>第1回：ポケカ抽選のリサーチを自動化するMuseプロンプト | コラム「ポケカ×Muse活用例」</title>
+<title>第1回：ポケカ抽選のリサーチを自動化するMuseプロンプト | コラム「ポケカ×Muse活用例」｜宝蔵院みくじ</title>
 <meta name="description" content="ポケカの抽選情報を「締切が近い順・出典つき」で集めるために、毎日運用して検証したMuse向けプロンプトを公開します。コピペで使える形に整え、失敗談も正直に書きました。">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2238%22%20rx%3D%226%22%20fill%3D%22%23d4af37%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2220%22%20width%3D%2252%22%20height%3D%2212%22%20rx%3D%226%22%20fill%3D%22%23b8912a%22%2F%3E%3Crect%20x%3D%2228%22%20y%3D%2220%22%20width%3D%228%22%20height%3D%2238%22%20fill%3D%22%23f5d76e%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2245%22%20r%3D%225%22%20fill%3D%22%237a5b12%22%2F%3E%3C%2Fsvg%3E">
+<link rel="icon" type="image/webp" href="./assets/mikuji-icon.webp">
 <meta property="og:title" content="第1回：ポケカ抽選のリサーチを自動化するMuseプロンプト | コラム「ポケカ×Muse活用例」">
 <meta property="og:description" content="ポケカの抽選情報を「締切が近い順・出典つき」で集めるために、毎日運用して検証したMuse向けプロンプトを公開します。">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://pokeka-alert-app.pages.dev/column-001.html">
-<meta property="og:site_name" content="ポケカBOX相場・予約アラート">
-<meta property="og:image" content="https://pokeka-alert-app.pages.dev/assets/hakomaru.webp">
+<meta property="og:site_name" content="ポケカBOX相場・抽選まとめ｜宝蔵院みくじ">
+<meta property="og:image" content="https://pokeka-alert-app.pages.dev/assets/mikuji-og.webp">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:site" content="@pokeka_alert">
 <meta name="twitter:title" content="第1回：ポケカ抽選のリサーチを自動化するMuseプロンプト">
@@ -29,7 +29,7 @@
 <link rel="canonical" href="https://pokeka-alert-app.pages.dev/column-001.html">
 </head>
 <body>
-<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">売り時チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">おすすめ</a><a href="./column.html" aria-current="page">コラム</a></div></nav>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">売り時チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">みくじのおすすめ</a><a href="./column.html" aria-current="page">コラム</a></div></nav>
 <header class="site-head"><div class="wrap">
 <p class="small"><a href="./column.html">← コラム一覧に戻る</a></p>
 <h1>ポケカ×Muse活用例 第1回：ポケカ抽選のリサーチを自動化するMuseプロンプト（毎日運用して検証済み）</h1>
@@ -37,7 +37,7 @@
 </div></header>
 <main><div class="wrap article">
 <p>「気づいたら、あのBOXの抽選が終わっていた」——ポケカを買う人なら一度は経験があるはずです。抽選は店舗ごとにバラバラに始まり、締切も条件も全部違います。全部を人力で追うのは、正直かなり大変です。</p>
-<p>このサイト「ポケカBOX相場・予約アラート」では、その情報収集をAIアシスタントの「Muse」に任せて、毎日自動で回しています。第1回のコラムでは、その中核にある「抽選リサーチ用プロンプト」を、コピペで使える形に整えて公開します。実際に毎日運用して、うまくいった点も失敗した点も確認済みの内容です。</p>
+<p>このサイト「ポケカBOX相場・抽選まとめ｜宝蔵院みくじ」では、その情報収集をAIアシスタントの「Muse」に任せて、毎日自動で回しています。第1回のコラムでは、その中核にある「抽選リサーチ用プロンプト」を、コピペで使える形に整えて公開します。実際に毎日運用して、うまくいった点も失敗した点も確認済みの内容です。</p>
 
 <h2>うちが実際に毎日やっていること</h2>
 <p>まず前提として、このサイトの運用の仕組みを簡単に紹介します。</p>
@@ -92,7 +92,7 @@
 <p>次回は、相場の値動きチェックを自動化する話を予定しています。</p>
 </div></main>
 <footer><div class="wrap">
-<section class="footer-aff"><h2>おすすめリンク</h2><p class="small">※PRを含みます。このおすすめリンクはアフィリエイト広告です。リンク先で購入された場合、当サイトに報酬が入ることがあります。価格は掲載時点のもので、変動します。</p><div id="footer-links"></div></section>
+<section class="footer-aff"><h2>みくじのおすすめリンク</h2><p class="small">※PRを含みます。このおすすめリンクはアフィリエイト広告です。リンク先で購入された場合、当サイトに報酬が入ることがあります。価格は掲載時点のもので、変動します。</p><div id="footer-links"></div></section>
 <nav>
 <a href="./column.html">コラム</a>
 <a href="./privacy.html">プライバシーポリシー</a>
@@ -100,9 +100,9 @@
 <a href="./about.html">運営者情報</a>
 <a href="./contact.html">お問い合わせ</a>
 </nav>
-<section class="footer-sns"><h2>更新通知はSNSで</h2><p class="small">相場の変動・値上がり速報・抽選の締切リマインドは、SNSでお知らせしています。フォローして最新情報を受け取ってください。</p><div class="sns-links"><a href="https://x.com/pokeka_alert" target="_blank" rel="noopener">X @pokeka_alert</a><a href="https://www.instagram.com/pokeka_alert/" target="_blank" rel="noopener">Instagram @pokeka_alert</a><a href="https://www.threads.net/@pokeka_alert" target="_blank" rel="noopener">Threads @pokeka_alert</a></div></section>
-<p class="small">ポケカBOX相場アラート</p>
-<p class="small">© 2026 ポケカBOX相場アラート</p>
+<section class="footer-sns"><h2>みくじと執事はこまるの更新通知はSNSで</h2><p class="small">相場の変動・値上がり速報・抽選の締切リマインドは、SNSでお知らせしています。フォローして最新情報を受け取ってください。</p><div class="sns-links"><a href="https://x.com/pokeka_alert" target="_blank" rel="noopener">X @pokeka_alert</a><a href="https://www.instagram.com/pokeka_alert/" target="_blank" rel="noopener">Instagram @pokeka_alert</a><a href="https://www.threads.net/@pokeka_alert" target="_blank" rel="noopener">Threads @pokeka_alert</a></div></section>
+<p class="small">ポケカBOX相場・抽選まとめ｜宝蔵院みくじ</p>
+<p class="small">© 2026 宝蔵院みくじ</p>
 <p class="small">「ポケモン」「ポケットモンスター」は任天堂・クリーチャーズ・ゲームフリークの登録商標です。当サイトは公式サイトではありません。</p>
 </div></footer>
 <script src="./assets/app.js"></script>
