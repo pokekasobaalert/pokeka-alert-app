@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第11回：誤予約・誤投稿を防ぐ「投稿統制」の型、投稿IDと二重確認と台帳照合 | コラム「ポケカ×Muse活用例」｜宝蔵院みくじ</title>
+<meta name="description" content="2026年12月28日の誤予約と同月30日のX誤投稿を受け、投稿IDなしの予約禁止・実画面での二重確認・証拠提出・台帳との双方向照合を決め事化した実例と、コピペ用プロンプトを公開。">
+<link rel="icon" type="image/webp" href="./assets/mikuji-icon.webp">
+<meta property="og:title" content="第11回：誤予約・誤投稿を防ぐ「投稿統制」の型、投稿IDと二重確認と台帳照合 | コラム「ポケカ×Muse活用例」">
+<meta property="og:description" content="2026年12月28日の誤予約と同月30日のX誤投稿を受け、投稿IDなしの予約禁止・実画面での二重確認・証拠提出・台帳との双方向照合を決め事化した実例と、コピペ用プロンプトを公開。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pokeka-alert-app.pages.dev/column-011.html">
+<meta property="og:site_name" content="ポケカBOX相場・抽選まとめ｜宝蔵院みくじ">
+<meta property="og:image" content="https://pokeka-alert-app.pages.dev/assets/mikuji-og.webp">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@pokeka_alert">
+<meta name="twitter:title" content="第11回：誤予約・誤投稿を防ぐ「投稿統制」の型、投稿IDと二重確認と台帳照合">
+<meta name="twitter:description" content="2026年12月28日の誤予約と同月30日のX誤投稿を受け、投稿IDなしの予約禁止・実画面での二重確認・証拠提出・台帳との双方向照合を決め事化した実例と、コピペ用プロンプトを公開。">
+<link rel="stylesheet" href="./assets/style.css">
+<style>
+.article p{margin:.9em 0}
+.article ul{margin:.6em 0.6em 1.2em;padding:0}
+.article li{margin:.3em 0}
+.prompt-box{background:#10161e;border:3px solid #1a1a1a;border-radius:12px;box-shadow:4px 4px 0 #1a1a1a;padding:16px;margin:16px 0}
+.prompt-box pre{white-space:pre-wrap;overflow-wrap:anywhere;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem;line-height:1.7;margin:0;color:#f2f2f2}
+.note-box{background:#fff7d6;color:#1a1a1a;border:3px solid #1a1a1a;border-left:10px solid #ffd60a;border-radius:12px;box-shadow:4px 4px 0 #1a1a1a;padding:12px 16px;margin:16px 0}
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6313911437531601" crossorigin="anonymous"></script>
+<link rel="canonical" href="https://pokeka-alert-app.pages.dev/column-011.html">
+</head>
+<body>
+<nav class="site-nav" aria-label="メインメニュー"><div class="nav-inner"><a href="./">トップ</a><a href="./mypage.html">マイページ</a><a href="./box.html">BOX相場</a><a href="./limited.html">限定セット</a><a href="./checker.html">売り時チェッカー</a><a href="./events.html">抽選・新弾</a><a href="./links.html">みくじのおすすめ</a><a href="./column.html" aria-current="page">コラム</a></div></nav>
+<header class="site-head"><div class="wrap">
+<p class="small"><a href="./column.html">← コラム一覧に戻る</a></p>
+<h1>ポケカ×Muse活用例 第11回：誤予約・誤投稿を防ぐ「投稿統制」の型、投稿IDと二重確認と台帳照合（実際に導入した運用）</h1>
+<p class="small">2027年1月1日／コラム「ポケカ×Muse活用例」第11回</p>
+</div></header>
+<main><div class="wrap article"><p>AIに投稿や予約を任せると、作業は速くなります。その代わり、間違えた時の間違え方も大きくなります。うちでは2026年12月28日に、動画の予約が本来とは違うチャンネルに入ってしまう事故が起きました。さらに2026年12月30日には、2つのブランドのX投稿を同時刻に並行実行したことで、共有していたブラウザプロフィールのアカウントが切り替わり、片方の投稿がもう片方のアカウントに出てしまいました（削除して再投稿済みです）。第11回は、その後に作った「投稿統制」の型の話です。</p>
+<h2>事故の共通点：自己申告で完了にしていた</h2>
+<ul>
+<li>作業した側が「予約しました」「投稿しました」と報告すれば、それで完了扱いにしていた</li>
+<li>投稿先のアカウントやチャンネル名を、実画面で確認する手順が固定されていなかった</li>
+<li>どの投稿が、どの媒体・どの時刻に入っているかの一覧（台帳）がなく、後から照合できなかった</li>
+</ul>
+<p>第9回で書いた「状態台帳＋証拠必須」と同じ根っこです。ただし投稿は、間違えると公開されてしまう分、もう一段厳しくする必要がありました。</p>
+<h2>決めた運用：投稿ID・二重確認・台帳照合</h2>
+<p>うちでは投稿・予約の手順を次のように固定しました。</p>
+<ul>
+<li><strong>投稿IDなしのアップロード・予約は禁止</strong>。投稿ごとにIDを振り、台帳に「媒体・時刻・内容」を先に記録してから作業する</li>
+<li><strong>実画面確認は2回</strong>。アップロード前と、予約確定直前に、画面上のチャンネル名・アカウント名を目で確認する</li>
+<li><strong>予約確定後は証拠を提出</strong>。予約一覧の画面を証拠として残し、作業した側の自己申告だけで完了にしない</li>
+<li><strong>毎日決まった時刻に台帳と予約一覧を双方向照合</strong>。台帳にあるのに予約がないものも、台帳にないのに予約があるものも、どちらも異常として扱う</li>
+<li><strong>手動投稿の前に重複確認</strong>。同じ内容が予約済み・公開済みでないかを実画面で確認し、予約で賄っている媒体・時刻に手動で重ねない</li>
+<li><strong>ブランド間で同時刻に並行実行しない</strong>。共有プロフィールのアカウント切り替わりが誤投稿の原因になったため、投稿ジョブの時刻自体をずらす</li>
+</ul>
+<p>ポイントは「気をつける」ではなく、確認のタイミングと証拠の形を先に決めてしまうことです。AIは手順が固定されていれば、その手順を毎回同じように踏めます。逆に「注意して投稿して」だけでは、事故の再発は防げませんでした。</p>
+<h2>コピペで使える「投稿統制」プロンプト</h2>
+<p>AIアシスタントに投稿・予約を任せる時に、そのまま使える指示文です。</p>
+<div class="prompt-box"><pre>投稿・予約作業は、次の統制手順を必ず踏んで。
+- 投稿ごとにIDを振り、媒体・時刻・内容を台帳に記録してから作業を始める。IDなしのアップロード・予約は禁止
+- アップロード前と予約確定直前の2回、画面上のチャンネル名・アカウント名を実画面で確認する
+- 予約確定後は予約一覧の画面を証拠として提出する。自己申告だけで「完了」としない
+- 手動投稿の前に、同じ内容が予約済み・公開済みでないか実画面で確認する
+- 複数アカウントの投稿を同時刻に並行実行しない。共有プロフィールではアカウントが切り替わることがある
+- 確認できない・証拠が取れない場合は、進めずにその旨を報告する。推測で「たぶん大丈夫」としない</pre></div>
+<h2>注意点：統制は「止めるため」ではなく「止まらないため」</h2>
+<div class="note-box"><p>この運用は2026年12月28日の誤予約と、同月30日の誤投稿を受けて整えたばかりです。「事故がゼロになった」とはまだ言えません。効果は、照合で異常を先に見つけられるかで、これから検証します。</p></div>
+<ul>
+<li><strong>出典確認・推測で埋めない・公式優先</strong>：投稿内容の数字や抽選情報は、公式告知で確認できたものだけを使います。統制の対象は投稿先だけでなく中身も同じです</li>
+<li><strong>確認手順は増やしすぎない</strong>：手順が重すぎると、結局省略されるようになります。うちでは「ID・2回確認・証拠・照合」の4点に絞りました</li>
+<li><strong>毎日投稿を止めないための仕組み</strong>：事故対応で投稿が止まるのが一番の損失です。統制は、安心して毎日回し続けるための下支えとして入れています</li>
+</ul>
+<h2>まとめ</h2>
+<p>AIに投稿を任せる時の失敗は、「作業が遅い」ことではなく「間違った場所に、間違ったものが出る」ことでした。うちの対策は、投稿IDを振り、実画面で2回確認し、証拠を残し、台帳と照合する型です。導入直後なので、次回以降、照合で実際に異常を拾えたかどうかを正直に報告します。</p>
+<p>相場は<a href="./box.html">BOX相場</a>と<a href="./limited.html">限定セット</a>、受付中の抽選は<a href="./events.html">抽選・新弾ページ</a>で毎日更新しています。</p>
+</div></main>
+<footer><div class="wrap">
+<section class="footer-aff"><h2>みくじのおすすめリンク</h2><p class="small">※PRを含みます。このおすすめリンクはアフィリエイト広告です。リンク先で購入された場合、当サイトに報酬が入ることがあります。価格は掲載時点のもので、変動します。</p><div id="footer-links"></div></section>
+<nav>
+<a href="./column.html">コラム</a>
+<a href="./privacy.html">プライバシーポリシー</a>
+<a href="./disclaimer.html">免責事項</a>
+<a href="./about.html">運営者情報</a>
+<a href="./contact.html">お問い合わせ</a>
+</nav>
+<section class="footer-sns"><h2>みくじと執事はこまるの更新通知はSNSで</h2><p class="small">相場の変動・値上がり速報・抽選の締切リマインドは、SNSでお知らせしています。フォローして最新情報を受け取ってください。</p><div class="sns-links"><a href="https://x.com/pokeka_alert" target="_blank" rel="noopener">X @pokeka_alert</a><a href="https://www.instagram.com/pokeka_alert/" target="_blank" rel="noopener">Instagram @pokeka_alert</a><a href="https://www.threads.net/@pokeka_alert" target="_blank" rel="noopener">Threads @pokeka_alert</a></div></section>
+<p class="small">ポケカBOX相場・抽選まとめ｜宝蔵院みくじ</p>
+<p class="small">© 2026 宝蔵院みくじ</p>
+<p class="small">「ポケモン」「ポケットモンスター」は任天堂・クリーチャーズ・ゲームフリークの登録商標です。当サイトは公式サイトではありません。</p>
+</div></footer>
+<script src="./assets/app.js"></script>
+<script src="./assets/pv.js" defer></script>
+</body>
+</html>
